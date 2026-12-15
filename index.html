@@ -3,372 +3,371 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Transformation Tycoon — Teaching AI Transformation</title>
-<meta name="description" content="A classroom board game and case video that teach how a legacy organisation becomes AI-driven: sequencing, technical debt, trust, and governance.">
+<title>Submission pack — Transformation Tycoon</title>
+<meta name="description" content="Class note on pedagogy tools: lecture, case method, experiential and collaborative learning, Bloom's taxonomy, how a course outline is built, and the types of assessment.">
 <link rel="stylesheet" href="assets/style.css">
+<style>
+  .note-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:26px;align-items:start}
+  .note-grid figure{margin:0}
+  .note-grid img{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:block}
+  .note-grid figcaption{font-size:12.5px;color:var(--muted);margin-top:9px;line-height:1.55}
+  .step{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-soft)}
+  .step:last-child{border-bottom:none}
+  .step .n{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--accent-2);line-height:1}
+  .step h3{margin:0 0 6px;font-size:16.5px;font-family:var(--serif);color:var(--ink)}
+  .step p{margin:0 0 8px;font-size:14px;color:var(--muted);line-height:1.6}
+  .step ul{margin:6px 0 0 18px;padding:0;font-size:13.5px;color:var(--muted);line-height:1.65}
+  .bloom{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 6px}
+  .bloom span{font-family:var(--sans);font-size:12px;letter-spacing:.04em;padding:7px 12px;border-radius:999px;
+    background:var(--tint);color:var(--accent);border:1px solid var(--line);font-weight:600}
+  .bloom span:last-child{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .bloom span:nth-child(5){background:var(--tint-warm);color:var(--accent-2);border-color:var(--line)}
+  .apply td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
+  .apply td{font-size:13.5px;line-height:1.55}
+  .comp{width:100%;border-collapse:collapse;margin:22px 0 10px;font-size:14px}
+  .comp th{text-align:left;font-family:var(--sans);font-size:11px;letter-spacing:.09em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;padding:10px 12px;border-bottom:1.5px solid var(--ink)}
+  .comp td{padding:13px 12px;border-bottom:1px solid var(--line-soft);vertical-align:middle;line-height:1.5}
+  .comp tr:hover td{background:var(--tint)}
+  .comp .no{font-family:var(--serif);color:var(--accent-2);font-weight:700;width:34px}
+  .comp .nm{font-weight:600;color:var(--ink)}
+  .comp .wt{width:130px;white-space:nowrap}
+  .bar{display:inline-block;height:7px;border-radius:4px;background:var(--accent);vertical-align:middle;
+    margin-right:9px;opacity:.85}
+  .wt b{font-family:var(--serif);font-size:15px;color:var(--ink)}
+  .pill{display:inline-block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;font-weight:700;
+    padding:4px 9px;border-radius:999px;white-space:nowrap}
+  .pill.done{background:#e7efe7;color:#2f5d3a;border:1px solid #c9ddcd}
+  .pill.pend{background:var(--tint-warm);color:var(--accent-2);border:1px solid #e8d9c4}
+  .comp tfoot td{border-top:1.5px solid var(--ink);border-bottom:none;font-weight:700;padding-top:14px}
+  .comp a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--line)}
+  .comp a:hover{border-bottom-color:var(--accent)}
+  .comp .path{font-family:var(--mono);font-size:10.5px;color:var(--muted);opacity:.8}
+  .comp .small{font-size:12.5px;border-bottom:1px solid var(--line-soft)}
+  .muted-cell{color:var(--muted);font-style:italic;font-size:13px}
+  .links-box{background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:20px 24px;margin:24px 0 8px}
+  .links-box h3{margin:0 0 4px;font-family:var(--serif);font-size:16px;color:var(--ink)}
+  .links-note{margin:0 0 10px;font-size:12.5px;color:var(--muted)}
+  .links-box ol{margin:10px 0 14px 20px;padding:0;font-size:13px;line-height:1.9;color:var(--ink)}
+  .links-box code{font-family:var(--mono);font-size:11.5px;background:var(--surface);border:1px solid var(--line-soft);
+    border-radius:4px;padding:2px 6px;color:var(--accent);word-break:break-all}
+  @media (max-width:820px){.note-grid{grid-template-columns:1fr}.comp .bar{display:none}}
+</style>
 </head>
 <body>
 
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="#top">Transformation&nbsp;Tycoon</a>
+    <a class="brand" href="index.html">Transformation&nbsp;Tycoon</a>
     <nav>
-      <a href="#approach">Approach</a>
-      <a href="#game">The game</a>
-      <a href="#mechanics">Mechanics</a>
-      <a href="#videos">Videos</a>
-      <a href="#case">Case study</a>
-      <a href="hr-simulation.html">HR simulation</a>
+      <a href="showcase.html#approach">The pack</a>
+      <a href="showcase.html#game">The game</a>
       <a href="course-outline.html">Course outline</a>
-      <a href="pedagogy-tools.html">Pedagogy note</a>
-      <a href="#run">Run sheet</a>
-      <a href="#deck">Deck</a>
+      <a href="#components" aria-current="page">Components</a>
+      <a href="showcase.html#case">Case study</a>
+      <a href="hr-simulation.html">HR simulation</a>
       <a class="nav-play" href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">Play&nbsp;&nearr;</a>
     </nav>
   </div>
 </header>
 
-<main id="top">
-
+<main>
   <section class="hero wrap">
-    <p class="eyebrow">Teaching case &middot; Management education</p>
-    <h1>Teaching AI transformation by letting students run one</h1>
-    <p class="lede">AI transformation is taught as slides and frameworks. Students can recite the sequence and still not feel why sequencing matters. This is a 60-minute class built so they find out by spending a budget.</p>
-    <div class="btn-row">
-      <a class="btn btn-primary" href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">Play the game</a>
-      <a class="btn btn-ghost" href="case.html">Read the case</a>
-      <a class="btn btn-ghost" href="#deck">See the deck</a>
-    </div>
+    <p class="eyebrow">Submission pack &middot; All components</p>
+    <h1>Teaching pack — every component in one place</h1>
+    <p class="lede">Six of the eight assessment components are built and linked below, each row pointing straight at the artefact. The class note on pedagogy follows, then how the pack applies it. The WAC report and class delivery are still outstanding.</p>
     <dl class="meta">
-      <div><dt>Format</dt><dd>Digital board game</dd></div>
-      <div><dt>Class</dt><dd>40 students, 60 minutes</dd></div>
-      <div><dt>Teams</dt><dd>8 teams of 5, five executive roles</dd></div>
-      <div><dt>Prior knowledge</dt><dd>None in coding or AI</dd></div>
+      <div><dt>Source</dt><dd>Handwritten class note, 2 pages</dd></div>
+      <div><dt>Covers</dt><dd>Tools · Bloom · Outline · Assessment</dd></div>
+      <div><dt>Frameworks</dt><dd>Kolb, Bloom, Biggs</dd></div>
+      <div><dt>Download</dt><dd><a href="assets/pedagogy/notes/pedagogy-tools-note.pdf">PDF, 696 KB</a></dd></div>
     </dl>
   </section>
 
-  <section class="wrap" id="problem">
-    <h2><span class="num">01</span> The gap</h2>
-    <p>Our course already uses games for accounting, supply chain, negotiation, entrepreneurship, operations, finance, leadership and strategy &mdash; drawn from SMU, MIT Sloan, Wharton, Darden and three free Android titles.</p>
-    <p class="pull">None of them teaches IT and AI transformation.</p>
-    <p>Students meet the topic as lecture slides and frameworks. They never take a sequencing decision, commit a budget to a foundation they cannot yet see a return on, or live with the debt of a shortcut. That is the gap this class fills.</p>
+
+  <section class="wrap" id="components">
+    <h2><span class="num">01</span> The components</h2>
+    <p>Eight components, weighted to a total of 100. Every delivered row links straight to the artefact itself, so the pack can be marked from this page without hunting through the site.</p>
+
+    <table class="comp">
+      <thead>
+        <tr><th>#</th><th>Component</th><th>Weight</th><th>Where to find it</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="no">1</td>
+          <td class="nm">Images</td>
+          <td class="wt"><span class="bar" style="width:35px"></span><b>10%</b></td>
+          <td>
+            <a href="course-outline.html#images">Gallery — six teaching diagrams</a><br>
+            <span class="path">course-outline.html#images</span><br>
+            <a class="small" href="assets/pedagogy/fig1-round-loop.svg">Fig 1</a> ·
+            <a class="small" href="assets/pedagogy/fig2-four-pedagogies.svg">Fig 2</a> ·
+            <a class="small" href="assets/pedagogy/fig3-northline-decision.svg">Fig 3</a> ·
+            <a class="small" href="assets/pedagogy/fig4-five-roles.svg">Fig 4</a> ·
+            <a class="small" href="assets/pedagogy/fig5-ten-sessions.svg">Fig 5</a> ·
+            <a class="small" href="assets/pedagogy/fig6-debt-sequencing.svg">Fig 6</a>
+          </td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">2</td>
+          <td class="nm">Videos</td>
+          <td class="wt"><span class="bar" style="width:35px"></span><b>10%</b></td>
+          <td>
+            <a href="showcase.html#videos">Video section — both narrations</a><br>
+            <span class="path">showcase.html#videos</span><br>
+            <a class="small" href="assets/baron-coburg-en.mp4">English, 1:32</a> ·
+            <a class="small" href="assets/baron-coburg-bn.mp4">Bengali, 1:41</a>
+          </td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">3</td>
+          <td class="nm">Case with teaching note</td>
+          <td class="wt"><span class="bar" style="width:70px"></span><b>20%</b></td>
+          <td>
+            <a href="case.html">Northline case — the ₹60 crore question</a><br>
+            <span class="path">case.html</span><br>
+            <a href="teaching-note.html">Teaching note — analysis, board plan, discussion flow</a><br>
+            <span class="path">teaching-note.html</span><br>
+            <a class="small" href="assets/northline-case-student.pdf">Case PDF (9 pp)</a> ·
+            <a class="small" href="assets/northline-teaching-note.pdf">Note PDF (8 pp)</a>
+          </td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">4</td>
+          <td class="nm">Games</td>
+          <td class="wt"><span class="bar" style="width:53px"></span><b>15%</b></td>
+          <td>
+            <a href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">Play Transformation Tycoon</a><br>
+            <span class="path">subu-prog.github.io/transformation-tycoon</span><br>
+            <a class="small" href="showcase.html#mechanics">How the game works</a> ·
+            <a class="small" href="showcase.html#run">Run sheet</a>
+          </td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">5</td>
+          <td class="nm">Course outline (10 sessions)</td>
+          <td class="wt"><span class="bar" style="width:35px"></span><b>10%</b></td>
+          <td>
+            <a href="course-outline.html">Ten-session outline</a><br>
+            <span class="path">course-outline.html</span><br>
+            <a class="small" href="assets/transformation-tycoon-deck.pdf">The deck (PDF)</a>
+          </td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">6</td>
+          <td class="nm">Class note on types of pedagogy</td>
+          <td class="wt"><span class="bar" style="width:18px"></span><b>5%</b></td>
+          <td>
+            <a href="#note">This page — scans, transcript, application</a><br>
+            <span class="path">index.html#note</span><br>
+            <a class="small" href="assets/pedagogy/notes/pedagogy-tools-note.pdf">Handwritten note (PDF, 2 pp)</a>
+          </td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">7</td>
+          <td class="nm">WAC report</td>
+          <td class="wt"><span class="bar" style="width:35px;opacity:.25"></span><b>10%</b></td>
+          <td><span class="muted-cell">Nothing to link yet — to be built and added here.</span></td>
+          <td><span class="pill pend">Pending</span></td>
+        </tr>
+        <tr>
+          <td class="no">8</td>
+          <td class="nm">Class delivery</td>
+          <td class="wt"><span class="bar" style="width:70px;opacity:.25"></span><b>20%</b></td>
+          <td><span class="muted-cell">Nothing to link yet — to be built and added here.</span></td>
+          <td><span class="pill pend">Pending</span></td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td></td><td>Total</td>
+          <td class="wt"><b>100%</b></td>
+          <td>Six of eight delivered — 70% of the weighting; 30% outstanding.</td>
+          <td></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <div class="links-box">
+      <h3>Links to send, in order</h3>
+      <p class="links-note">Plain addresses, one per component, for pasting into a mail or a submission form.</p>
+      <ol>
+        <li><b>Images</b> — <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/course-outline.html#images</code></li>
+        <li><b>Videos</b> — <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/showcase.html#videos</code></li>
+        <li><b>Case</b> — <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/case.html</code> · <b>Note</b> — <code>…/teaching-note.html</code></li>
+        <li><b>Game</b> — <code>https://subu-prog.github.io/transformation-tycoon/</code></li>
+        <li><b>Course outline</b> — <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/course-outline.html</code></li>
+        <li><b>Pedagogy note</b> — <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/pedagogy-tools.html</code></li>
+        <li><b>WAC report</b> — pending</li>
+        <li><b>Class delivery</b> — pending</li>
+      </ol>
+      <p class="links-note">One link for the whole pack: <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/</code></p>
+    </div>
+
+    <p style="font-size:12.5px;color:var(--muted);margin-top:10px">Weights are as given in the assessment sheet. Status reflects what exists as an artefact on this site, not what has been marked.</p>
   </section>
 
-  <section class="wrap" id="approach">
-    <h2><span class="num">02</span> The approach</h2>
-    <p>Four pedagogies in sequence. Students play first, reflect on what happened, link it to the concept, then apply it to real cases.</p>
-    <div class="grid4">
-      <article class="card">
-        <h3>Game</h3>
-        <p>The main method. A board game where the only way to learn is to decide.</p>
-      </article>
-      <article class="card">
-        <h3>Role play</h3>
-        <p>Five executive roles argue for different priorities inside one team of five.</p>
-      </article>
-      <article class="card">
-        <h3>Simulation</h3>
-        <p>Budgets, event cards and scores imitate the texture of a real transformation.</p>
-      </article>
-      <article class="card">
-        <h3>Debrief</h3>
-        <p>Twelve minutes making explicit what the gameplay taught implicitly.</p>
-      </article>
-    </div>
-    <div class="grid4 tools">
-      <article class="card"><h4>Team screen</h4><p>A web app on one device per team. Nothing to install.</p></article>
-      <article class="card"><h4>Projector view</h4><p>The board, event cards and leaderboard for the whole class.</p></article>
-      <article class="card"><h4>Facilitator console</h4><p>Start, pause and pace the game from one laptop.</p></article>
-      <article class="card"><h4>Debrief report</h4><p>Shows each team's decisions, plus an exit poll on what was learnt.</p></article>
+  <section class="wrap" id="note">
+    <h2><span class="num">02</span> The note itself</h2>
+    <div class="note-grid">
+      <figure>
+        <img src="assets/pedagogy/notes/page-1.png" alt="Handwritten page 1: pedagogy tools and Bloom's taxonomy">
+        <figcaption><b>Page 1.</b> Pedagogy tools — lecture, case method, experiential learning (Kolb), collaborative learning — then Bloom's six levels with their typical verbs.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/pedagogy/notes/page-2.png" alt="Handwritten page 2: making a course outline and types of assessment">
+        <figcaption><b>Page 2.</b> Making a course outline — title to constructive alignment — and the three types of assessment with their formats and dimensions.</figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="wrap" id="game">
-    <h2><span class="num">03</span> The game</h2>
-    <p>Eight teams of five&mdash;CEO, CIO, CFO, CHRO, Chief Risk Officer&mdash;each run a legacy company. Two teams play each company, so every team has a direct rival.</p>
-    <ul class="companies">
-      <li>Retail bank</li>
-      <li>Hospital chain</li>
-      <li>Retail chain</li>
-      <li>Manufacturer</li>
-    </ul>
-    <div class="stats">
-      <div><strong>8</strong><span>teams of 5</span></div>
-      <div><strong>8</strong><span>rounds</span></div>
-      <div><strong>6</strong><span>budget points per round</span></div>
-      <div><strong>60</strong><span>minutes including debrief</span></div>
+  <section class="wrap" id="transcript">
+    <h2><span class="num">03</span> Transcript</h2>
+
+    <div class="step">
+      <div class="n">1</div>
+      <div>
+        <h3>Lecture</h3>
+        <p>Lecture, plus interactive lecture with questions and polls.</p>
+      </div>
     </div>
 
-    <div class="play-block">
-      <div class="play-head">
-        <div>
-          <h3>Where to play</h3>
-          <p>Runs in the browser at <a href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">subu-prog.github.io/transformation-tycoon</a>. No install, no account. Students need one device per team; the facilitator needs one laptop.</p>
+    <div class="step">
+      <div class="n">2</div>
+      <div>
+        <h3>Case method</h3>
+        <p>The Harvard style — discussion led, with students analysing real decisions.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="n">3</div>
+      <div>
+        <h3>Experiential learning</h3>
+        <p>Kolb's cycle: simulations.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="n">4</div>
+      <div>
+        <h3>Collaborative learning</h3>
+        <p>Group work, think-pair-share, and peer teaching.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="n">5</div>
+      <div>
+        <h3>Bloom's taxonomy</h3>
+        <p>Six levels, each with its typical verb:</p>
+        <div class="bloom">
+          <span>Remember · define</span>
+          <span>Understand · explain</span>
+          <span>Apply · use</span>
+          <span>Analyse · compare</span>
+          <span>Evaluate · justify</span>
+          <span>Create · design</span>
         </div>
-        <a class="btn btn-primary" href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">Open the game</a>
-      </div>
-      <div class="grid3 entries">
-        <article class="card entry">
-          <h4>Team screen</h4>
-          <p>Students join with the session code and a team name, then pick their executive role.</p>
-        </article>
-        <article class="card entry">
-          <h4>Facilitator console</h4>
-          <p>Create a session, share the code and PIN, then start, pause and pace the rounds.</p>
-        </article>
-        <article class="card entry">
-          <h4>Projector view</h4>
-          <p>The board, event cards and leaderboard, sized for the classroom screen.</p>
-        </article>
-      </div>
-      <p class="small">A facilitator needs the PIN to resume a session&mdash;keep it off the projector.</p>
-    </div>
-
-    <h3>The board</h3>
-    <p>A loop of 24 spaces: ten capabilities in five colour groups, six AI use cases, four event spaces and four corners. Start is space 0 and play runs clockwise. Unlike Monopoly, spaces are not exclusive&mdash;any number of teams can buy the same capability, because every company builds its own.</p>
-    <div class="grid3">
-      <article class="card"><h4>Data</h4><p>Data Quality and Cleaning &middot; Data Platform</p></article>
-      <article class="card"><h4>Cloud and integration</h4><p>Cloud Migration &middot; APIs and Integration</p></article>
-      <article class="card"><h4>Talent</h4><p>AI and Data Team &middot; Workforce Upskilling</p></article>
-      <article class="card"><h4>Governance and security</h4><p>Responsible AI Policy &middot; Cybersecurity</p></article>
-      <article class="card"><h4>Change</h4><p>Change Management Office &middot; Leadership Sponsorship</p></article>
-      <article class="card"><h4>AI use cases</h4><p>Chatbot &middot; Copilot &middot; Automation &middot; Forecasting &middot; Fraud Detection &middot; Recommendations</p></article>
-    </div>
-    <p class="small">Corners: Start, Regulator Audit, Innovation Hub, Board Review. Event spaces let a team draw an extra card of its own.</p>
-  </section>
-
-  <section class="wrap" id="mechanics">
-    <h2><span class="num">04</span> The mechanic that does the teaching</h2>
-    <p>A use case earns value only when the capabilities it depends on are owned. This one rule carries the whole lesson.</p>
-
-    <div class="grid3 states">
-      <article class="card state">
-        <h4>Pilot</h4>
-        <p>A prerequisite is missing. The use case pays <strong>nothing</strong> until the last one is bought.</p>
-      </article>
-      <article class="card state">
-        <h4>Live</h4>
-        <p>All prerequisites owned. Pays its <strong>full value</strong> every round.</p>
-      </article>
-      <article class="card state">
-        <h4>Fast-tracked</h4>
-        <p>Launched early with gaps. Pays now, but adds <strong>one debt token per gap</strong>.</p>
-      </article>
-    </div>
-    <p class="callout">And until a team owns the Change Management Office, every use case pays only half its value. Tools without change management are worth less than their pilot claimed.</p>
-
-    <h3>Event cards are symmetric</h3>
-    <p>One card is revealed to the whole class each round from round 2. The same card rewards a prepared team and punishes an unprepared one&mdash;which is how governance and security stop feeling like overhead.</p>
-    <table>
-      <caption>Four of the twelve event cards</caption>
-      <thead><tr><th>Event</th><th>Without the capability</th><th>With it</th></tr></thead>
-      <tbody>
-        <tr><td>Data breach</td><td>No Cybersecurity: lose 3 Trust and 3 budget</td><td>Gain 1 Trust</td></tr>
-        <tr><td>Chatbot answer goes viral</td><td>No Responsible AI Policy: lose 3 Trust</td><td>No effect</td></tr>
-        <tr><td>Employees resist the new tools</td><td>No Change Management Office: lose 2 value</td><td>Gain 2 value</td></tr>
-        <tr><td>Vendor price hike</td><td>Vendor-bought use case: pay 2 or pause it</td><td>Built in-house: no effect</td></tr>
-      </tbody>
-    </table>
-
-    <h3>The winner is not the richest team</h3>
-    <p>Transformation Score combines three things. During play the leaderboard shows value only; the weights stay hidden until the final reveal, so the team that looked richest is often overtaken.</p>
-    <div class="formula">
-      <span>Value earned</span><span class="op">+</span><span>Customer trust</span><span class="op">&minus;</span><span>Technical debt</span>
-    </div>
-    <p class="small">Trust starts at 5 and moves with events and the regulator's audit. One debt token is charged for every shortcut still unpaid at the end. Do not reveal the weights before the game ends.</p>
-  </section>
-
-  <section class="wrap" id="concepts">
-    <h2><span class="num">05</span> Nine concepts, each taught by a mechanic</h2>
-    <p>Every concept on the course sits behind one rule, so students meet it through their own decision rather than a slide.</p>
-    <table class="concepts">
-      <thead><tr><th>Concept</th><th>How the game teaches it</th></tr></thead>
-      <tbody>
-        <tr><td>Foundations first</td><td>Use cases earn nothing until their prerequisites are owned</td></tr>
-        <tr><td>Pilot purgatory</td><td>A use case without prerequisites stays a pilot</td></tr>
-        <tr><td>Technical debt</td><td>Fast-tracking adds debt that taxes every round</td></tr>
-        <tr><td>Responsible AI</td><td>Missing governance costs Trust when events strike</td></tr>
-        <tr><td>Change management</td><td>Half value until the Change Management Office exists</td></tr>
-        <tr><td>Talent</td><td>The AI team costs more as rivals hire the same skills</td></tr>
-        <tr><td>Build or buy</td><td>Vendors are cheaper but exposed to price hikes</td></tr>
-        <tr><td>Sequencing</td><td>Six points a round and more options than money</td></tr>
-        <tr><td>Measuring value</td><td>The score counts outcomes, trust and debt&mdash;not spend</td></tr>
-      </tbody>
-    </table>
-    <div class="example">
-      <h4>Worked illustration, not class data</h4>
-      <p>Two teams run the same retail chain under the starting rules, one buying foundations first and one fast-tracking from round one. They are level until round four; the foundation-first team then pulls away. Final value: <strong>58 against 39</strong>. The rushing team spends 18 budget points on debt interest and its largest use case never goes live.</p>
-      <p class="small">This is a hand-worked example that leaves out dice, fees and events. Real games vary.</p>
-    </div>
-  </section>
-
-  <section class="wrap" id="videos">
-    <h2><span class="num">06</span> The case video</h2>
-    <p>Before the game, students meet the argument as a parable: <em>Baron Coburg &mdash; the first AI ROI case?</em> A landlord, two farmers, and an infographic that does not survive scrutiny.</p>
-
-    <div class="videos">
-      <figure class="video-card">
-        <video controls preload="metadata" poster="assets/poster-en.jpg" playsinline>
-          <source src="assets/baron-coburg-en.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <figcaption><strong>English narration</strong><span>1 min 32 s</span></figcaption>
-      </figure>
-      <figure class="video-card">
-        <video controls preload="metadata" poster="assets/poster-bn.jpg" playsinline>
-          <source src="assets/baron-coburg-bn.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <figcaption><strong>Bengali narration</strong><span>Same visuals, 1 min 41 s</span></figcaption>
-      </figure>
-    </div>
-
-    <h3>The story in three lines</h3>
-    <p>Ivan brings in 223 bushels &mdash; the bigger harvest &mdash; but his plough is broken beyond repair and he still owes the ploughmaker. Frederick brings in only 105, but his equipment is preserved for more seasons. The infographic reports 10.7 against 12.2 net per acre and calls Frederick about 14% better.</p>
-
-    <h3>Then it turns on the arithmetic</h3>
-    <p>The video's real move is that those figures <strong>do not reconcile with the case data</strong>. It says so on screen: unresolved, not verified, illustrative rather than a calculation of return. The point is not that the numbers are wrong&mdash;it is that a flashy pilot is not evidence of a return.</p>
-
-    <h3>The translation students should leave with</h3>
-    <table>
-      <thead><tr><th>The feudal story</th><th>In an AI programme</th></tr></thead>
-      <tbody>
-        <tr><td>Bushels harvested</td><td>Demo vanity metrics</td></tr>
-        <tr><td>Seed and fertiliser</td><td>Tokens and compute</td></tr>
-        <tr><td>The ox</td><td>Shared platform infrastructure</td></tr>
-        <tr><td>The plough</td><td>Scaffolding and tech debt</td></tr>
-        <tr><td>The ploughmaker's bill</td><td>Unpaid vendor liabilities</td></tr>
-      </tbody>
-    </table>
-    <p class="pull">Don't judge an AI pilot by its flashy demo. Count the costs, the debt, and what's left standing afterwards.</p>
-  </section>
-
-  <section class="wrap" id="together">
-    <h2><span class="num">07</span> Why the video and the game sit together</h2>
-    <p>They teach the same idea from opposite ends. The video states the argument; the game makes students pay for getting it wrong.</p>
-    <div class="pair">
-      <div>
-        <h3>The video gives the parable</h3>
         <ul>
-          <li>Output is not return</li>
-          <li>Hidden debt outlives the project</li>
-          <li>Vendor liabilities are real liabilities</li>
-          <li>The infographic can be wrong and still persuasive</li>
-        </ul>
-      </div>
-      <div>
-        <h3>The game makes it cost something</h3>
-        <ul>
-          <li>Fast-track a use case, take a debt token every round</li>
-          <li>Skip Change Management, every use case pays half</li>
-          <li>Skip governance, the next event card bills you</li>
-          <li>The final score counts debt nobody saw during play</li>
+          <li>Uses: writing learning outcomes, choosing a pedagogy, and setting exams at the right level.</li>
+          <li>Cognitive domain — with the affective and psychomotor domains alongside it.</li>
+          <li>Point to make: postgraduate courses should push towards <b>analyse, evaluate and create</b>.</li>
         </ul>
       </div>
     </div>
-    <p class="small">One facilitation note: the video spends time on the arithmetic discrepancy. Make sure students leave with &ldquo;count the debt&rdquo; rather than &ldquo;the numbers were wrong&rdquo;.</p>
-  </section>
 
-  <section class="wrap" id="case">
-    <h2><span class="num">08</span> The case study</h2>
-    <p>A decision-forcing case that puts students inside the same problem the game simulates. It runs in 60 or 75 minutes.</p>
-
-    <div class="case-teaser">
-      <div class="case-body">
-        <h3>Northline Retail: The ₹60&nbsp;Crore Question</h3>
-        <p>A legacy retailer has spent ₹22.4 crore on fourteen AI pilots. Three are in production. The board has approved ₹60 crore for the next phase and must choose between buying foundations and scaling the two promising pilots.</p>
-        <p>The Chief Digital Officer has three days to recommend one. The financial comparison clearly favours scaling — and the arithmetic behind it does not survive scrutiny.</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="case.html">Read the case</a>
-          <a class="btn btn-ghost" href="teaching-note.html">Teaching note</a>
-        </div>
-        <p class="small">Student case: 9 pages, six discussion questions, four exhibits. Teaching note: 8 pages, instructor only — analysis, board plan, discussion flow and the planted defects.</p>
-      </div>
-      <div class="case-facts">
-        <div><strong>14</strong><span>pilots, 3 in production</span></div>
-        <div><strong>₹22.4 cr</strong><span>spent to date</span></div>
-        <div><strong>₹60 cr</strong><span>to allocate</span></div>
-        <div><strong>6</strong><span>discussion questions</span></div>
+    <div class="step">
+      <div class="n">6</div>
+      <div>
+        <h3>Making a course outline</h3>
+        <ul>
+          <li>Course title, credits, prerequisite and instructor details.</li>
+          <li>Course objectives, then Course Learning Outcomes (CLOs) written with Bloom verbs and mapped to programme outcomes.</li>
+          <li>Session plan: topic, reading or cases, and the pedagogy for each session.</li>
+          <li>Assessment plan with weightages, linked to the CLOs.</li>
+          <li>Readings; policies on attendance, academic integrity and plagiarism; and the grading scheme.</li>
+          <li>Constructive alignment (Biggs), where course, teaching activities and assessment line up.</li>
+        </ul>
       </div>
     </div>
-  </section>
 
-  <section class="wrap" id="run">
-    <h2><span class="num">09</span> The 60-minute run</h2>
-    <div class="timeline">
-      <div class="tl-row"><span class="tl-time">0&ndash;3</span><div><strong>Join</strong><p>Form teams, enter the code, pick roles</p></div></div>
-      <div class="tl-row"><span class="tl-time">3&ndash;8</span><div><strong>Briefing</strong><p>Rules and one worked example</p></div></div>
-      <div class="tl-row hl"><span class="tl-time">8&ndash;46</span><div><strong>Play</strong><p>Eight rounds of 4 min 45 s &mdash; roll 15 s, decide 2 min 30 s, event 60 s, payout 60 s</p></div></div>
-      <div class="tl-row"><span class="tl-time">46&ndash;48</span><div><strong>Reveal</strong><p>Final scores, one component at a time</p></div></div>
-      <div class="tl-row hl"><span class="tl-time">48&ndash;60</span><div><strong>Debrief</strong><p>Discuss what won and why</p></div></div>
-    </div>
-    <p class="small">All teams play every phase at the same time, so nobody waits for a turn. Round one has no event card. If the class runs late, cut to six rounds&mdash;but do not shorten the debrief, because that is where the learning is made explicit.</p>
-
-    <h3>Three questions to open the debrief</h3>
-    <ol class="questions">
-      <li>Which team led after round 3, and which team won?</li>
-      <li>Who fast-tracked a use case? Was it worth the debt?</li>
-      <li>What would you buy first if you played again?</li>
-    </ol>
-    <p class="pull">AI transformation is won on data, people and governance&mdash;not on the model.</p>
-  </section>
-
-  <section class="wrap" id="deck">
-    <h2><span class="num">10</span> The deck</h2>
-    <p>The fifteen slides this page is built from. Step through them here, or open the PDF to present from it.</p>
-
-    <div class="deck-viewer">
-      <figure class="deck-stage">
-        <img id="deckImage" src="assets/deck/slide-01.jpg" alt="Slide 1 of 15 from the Transformation Tycoon deck" width="1584" height="891">
-        <figcaption class="deck-bar">
-          <button class="deck-btn" id="deckPrev" type="button" aria-label="Previous slide">&larr;&nbsp;Previous</button>
-          <span class="deck-count">Slide <span id="deckNow">1</span> of 15</span>
-          <button class="deck-btn" id="deckNext" type="button" aria-label="Next slide">Next&nbsp;&rarr;</button>
-        </figcaption>
-      </figure>
-      <div class="deck-thumbs" id="deckThumbs" role="tablist" aria-label="Slides in the deck"></div>
-    </div>
-
-    <div class="btn-row deck-actions">
-      <a class="btn btn-primary" href="assets/transformation-tycoon-deck.pdf" target="_blank" rel="noopener">Open the PDF</a>
-      <a class="btn btn-ghost" href="assets/transformation-tycoon-deck.pdf" download>Download the deck</a>
-    </div>
-    <p class="small">The PDF is 510&nbsp;KB and carries the same fifteen slides. In the viewer, the left and right arrow keys also move between slides.</p>
-  </section>
-
-  <section class="wrap" id="hr">
-    <h2><span class="num">11</span> The HR simulation</h2>
-    <p>The same approach applied to a different subject. <strong>HR Flow Lab</strong> is a live, nine-round simulation that makes HR processes visible by making students decide under a clock.</p>
-
-    <div class="case-teaser">
-      <div class="case-body">
-        <h3>HR Flow Lab</h3>
-        <p>Students join with a session code, face nine decisions at thirty seconds each, and watch a live leaderboard form across the room. The score is not the lesson &mdash; the cluster of identical wrong answers is.</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="https://sim.techsambad.com/" target="_blank" rel="noopener">Open HR Flow Lab</a>
-          <a class="btn btn-ghost" href="hr-simulation.html">How it runs</a>
-        </div>
-        <p class="small">Browser-based with nothing to install. Runs as a live session with a code from the facilitator.</p>
-      </div>
-      <div class="case-facts">
-        <div><strong>9</strong><span>rounds</span></div>
-        <div><strong>30&nbsp;s</strong><span>to decide each one</span></div>
-        <div><strong>Live</strong><span>leaderboard across the room</span></div>
-        <div><strong>HRIS</strong><span>enterprise processes</span></div>
+    <div class="step">
+      <div class="n">7</div>
+      <div>
+        <h3>Types of assessment</h3>
+        <ul>
+          <li><b>Diagnostic</b> — prior knowledge.</li>
+          <li><b>Formative</b> — during teaching.</li>
+          <li><b>Summative</b> — assessment of learning.</li>
+          <li>Formats: MCQs, long and short answer.</li>
+          <li>Other dimensions: continuous versus end-term, individual versus group, peer assessment.</li>
+          <li>Use a mix of formats, aligned to the CLOs.</li>
+        </ul>
       </div>
     </div>
   </section>
 
+  <section class="wrap" id="apply">
+    <h2><span class="num">04</span> How this pack uses each tool</h2>
+    <p>The note is not decoration. Every session in the <a href="course-outline.html">ten-session outline</a> draws on these tools deliberately, and the mapping is explicit so a reviewer can check it.</p>
+
+    <table class="outline-table apply">
+      <thead>
+        <tr><th style="width:230px">Tool from the note</th><th>Where it appears in the pack</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Experimental learning (Kolb)</td>
+          <td>The board game is the concrete experience; the round debrief is reflective observation; the concept session is abstract conceptualisation; the Northline case is active experimentation. The pack runs the Kolb cycle twice, not once.</td>
+        </tr>
+        <tr>
+          <td>Case method</td>
+          <td>Northline Retail's ₹60 crore question, taught Harvard-style: students commit to a path before the instructor speaks, then defend it.</td>
+        </tr>
+        <tr>
+          <td>Collaborative learning</td>
+          <td>Teams of five hold five executive roles and rotate them, so peer teaching happens because a student must argue from a seat they did not pick.</td>
+        </tr>
+        <tr>
+          <td>Bloom's taxonomy</td>
+          <td>Assessment sits at <b>analyse, evaluate and create</b> — a sequencing memo, a debt forecast, a board paper — not at remember or understand, following the note's point about postgraduate level.</td>
+        </tr>
+        <tr>
+          <td>Making a course outline</td>
+          <td>The <a href="course-outline.html">ten-session page</a> follows the note's order: title and details, objectives, CLOs with Bloom verbs, session plan with a pedagogy per session, assessment with weightages, policies, then constructive alignment.</td>
+        </tr>
+        <tr>
+          <td>Types of assessment</td>
+          <td>Session 1's sealed hypothesis is <b>diagnostic</b>; the round debriefs are <b>formative</b>; the board defence is <b>summative</b>. Formats mix written memos, oral defence and peer assessment.</td>
+        </tr>
+        <tr>
+          <td>Constructive alignment (Biggs)</td>
+          <td>Each session's artefact is the thing its CLO asks for — the outline table lists them side by side so misalignment is visible.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="btn-row" style="margin-top:26px">
+      <a class="btn btn-primary" href="course-outline.html">See the course outline</a>
+      <a class="btn btn-ghost" href="assets/pedagogy/notes/pedagogy-tools-note.pdf">Download the note</a>
+      <a class="btn btn-ghost" href="teaching-note.html">Instructor note</a>
+    </div>
+  </section>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
-    <p><strong>Transformation Tycoon</strong> &mdash; teaching material for a 60-minute management class on IT and AI transformation.</p>
-    <p><a href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">Play the game &nearr;</a></p>
-    <p class="small">Prepared by Subhankar Pattanayak, IMI Bhubaneswar. Case video script and game design are working drafts; the 58-vs-39 figures are a worked illustration, not observations from a delivered class.</p>
+    <p>Transformation Tycoon — teaching material for IT and AI transformation. Subhankar Pattanayak, IMI Bhubaneswar.</p>
   </div>
 </footer>
 
-<script src="assets/deck.js"></script>
 </body>
 </html>
