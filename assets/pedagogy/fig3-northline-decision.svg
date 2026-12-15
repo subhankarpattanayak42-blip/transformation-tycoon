@@ -1,49 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580" role="img" aria-label="Two process flows: an as-is process automated as-is, and the same process redesigned">
-<rect width="1000" height="580" fill="#fbfaf8"/>
-<text x="56.0" y="52.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="26" fill="#16181d" font-weight="700" text-anchor="start">Automating a bad process keeps it bad</text>
-<text x="56.0" y="78.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#6d8299" font-weight="400" text-anchor="start">the same AI, two processes, two outcomes</text>
-<text x="64.0" y="114.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8c3b2e" font-weight="700" text-anchor="start" letter-spacing="1.3">AS IT RUNS TODAY</text>
-<rect x="70.0" y="140.0" width="150.0" height="54.0" rx="8" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="1.8" opacity="1"/>
-<text x="145.0" y="164.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#16181d" font-weight="600" text-anchor="middle">intake</text>
-<text x="145.0" y="180.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6d8299" font-weight="400" text-anchor="middle">email</text>
-<path d="M 224 167 l 14 0 M 232 162 l 7 5 l -7 5" fill="none" stroke="#8c3b2e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="240.0" y="140.0" width="150.0" height="54.0" rx="8" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="1.8" opacity="1"/>
-<text x="315.0" y="164.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#16181d" font-weight="600" text-anchor="middle">five approvals</text>
-<text x="315.0" y="180.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6d8299" font-weight="400" text-anchor="middle">serial, 9 days</text>
-<path d="M 394 167 l 14 0 M 402 162 l 7 5 l -7 5" fill="none" stroke="#8c3b2e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="410.0" y="140.0" width="150.0" height="54.0" rx="8" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="1.8" opacity="1"/>
-<text x="485.0" y="164.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#16181d" font-weight="600" text-anchor="middle">re-key</text>
-<text x="485.0" y="180.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6d8299" font-weight="400" text-anchor="middle">manual</text>
-<path d="M 564 167 l 14 0 M 572 162 l 7 5 l -7 5" fill="none" stroke="#8c3b2e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="580.0" y="140.0" width="150.0" height="54.0" rx="8" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="1.8" opacity="1"/>
-<text x="655.0" y="164.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#16181d" font-weight="600" text-anchor="middle">batch</text>
-<text x="655.0" y="180.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6d8299" font-weight="400" text-anchor="middle">overnight</text>
-<path d="M 734 167 l 14 0 M 742 162 l 7 5 l -7 5" fill="none" stroke="#8c3b2e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="750.0" y="140.0" width="150.0" height="54.0" rx="8" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="1.8" opacity="1"/>
-<text x="825.0" y="164.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#16181d" font-weight="600" text-anchor="middle">post</text>
-<text x="825.0" y="180.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6d8299" font-weight="400" text-anchor="middle">errors</text>
-<text x="70.0" y="218.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">a chatbot is bolted onto the front and the nine days remain</text>
-<text x="64.0" y="274.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#2f5d3a" font-weight="700" text-anchor="start" letter-spacing="1.3">THE SAME WORK, REDESIGNED</text>
-<rect x="70.0" y="300.0" width="150.0" height="54.0" rx="8" fill="#fbfaf8" stroke="#2f5d3a" stroke-width="1.8" opacity="1"/>
-<text x="145.0" y="324.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#16181d" font-weight="600" text-anchor="middle">request</text>
-<text x="145.0" y="340.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6d8299" font-weight="400" text-anchor="middle">one form</text>
-<path d="M 224 327 l 14 0 M 232 322 l 7 5 l -7 5" fill="none" stroke="#2f5d3a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="240.0" y="300.0" width="150.0" height="54.0" rx="8" fill="#fbfaf8" stroke="#2f5d3a" stroke-width="1.8" opacity="1"/>
-<text x="315.0" y="324.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#16181d" font-weight="600" text-anchor="middle">straight-through</text>
-<text x="315.0" y="340.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6d8299" font-weight="400" text-anchor="middle">rules first, AI for edge cases</text>
-<path d="M 394 327 l 14 0 M 402 322 l 7 5 l -7 5" fill="none" stroke="#2f5d3a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="410.0" y="300.0" width="150.0" height="54.0" rx="8" fill="#fbfaf8" stroke="#2f5d3a" stroke-width="1.8" opacity="1"/>
-<text x="485.0" y="324.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#16181d" font-weight="600" text-anchor="middle">exception only</text>
-<text x="485.0" y="340.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6d8299" font-weight="400" text-anchor="middle">human decides</text>
-<text x="70.0" y="378.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">the queue disappears because the approvals were deleted, not automated</text>
-<rect x="70.0" y="232.0" width="92.0" height="26.0" rx="13" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="116.0" y="250.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#fbfaf8" font-weight="700" text-anchor="middle" letter-spacing="1">AI HERE</text>
-<rect x="620.0" y="396.0" width="320.0" height="120.0" rx="12" fill="#f6efe2" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
-<text x="644.0" y="428.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a15c1f" font-weight="700" text-anchor="start">The question to ask first</text>
-<text x="644.0" y="452.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#16181d" font-weight="400" text-anchor="start">why does this step exist at all?</text>
-<text x="644.0" y="472.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="start">if nobody can answer, automation merely</text>
-<text x="644.0" y="488.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="start">makes the delay cheaper to keep.</text>
-<line x1="56.0" y1="538.0" x2="944.0" y2="538.0" stroke="#e9eef4" stroke-width="1.3" stroke-linecap="round"/>
-<text x="56.0" y="560.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">Illustrative flows, drawn to contrast automation-as-is with redesign.</text>
-<text x="944.0" y="560.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="600" text-anchor="end" letter-spacing="1.3">Transformation Tycoon</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-label="Two pipes: one kinked through five valves, one straight with a single valve">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f4ee"/><stop offset="1" stop-color="#eef2f7"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd3e6"/><stop offset="1" stop-color="#7ea3c4"/></linearGradient><linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7dae8"/></linearGradient><linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ea3c4"/><stop offset="1" stop-color="#4a6f94"/></linearGradient></defs>
+<rect width="1000" height="620" fill="url(#sky)"/>
+<text x="56.0" y="54.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="25" fill="#16181d" font-weight="700" text-anchor="start" opacity="1">Automating a bad process keeps it bad</text>
+<text x="56.0" y="79.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1">one robot at the mouth of the pipe changes nothing downstream</text>
+<path d="M 120 190 C 210 190, 210 240, 300 240 C 390 240, 390 190, 480 190 C 570 190, 570 250, 660 250 C 730 250, 740 210, 800 210" fill="none" stroke="#cdc7ba" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 120 190 C 210 190, 210 240, 300 240 C 390 240, 390 190, 480 190 C 570 190, 570 250, 660 250 C 730 250, 740 210, 800 210" fill="none" stroke="#fbfaf8" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 120 190 C 210 190, 210 240, 300 240 C 390 240, 390 190, 480 190 C 570 190, 570 250, 660 250 C 730 250, 740 210, 800 210" fill="none" stroke="#e6e0d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="10 12"/>
+<line x1="150.0" y1="190.0" x2="150.0" y2="164.0" stroke="#8c3b2e" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<circle cx="150.0" cy="158.0" r="9.0" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="2.4" opacity="1"/>
+<circle cx="150.0" cy="190.0" r="13.0" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="2.4" opacity="1"/>
+<line x1="300.0" y1="240.0" x2="300.0" y2="214.0" stroke="#8c3b2e" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<circle cx="300.0" cy="208.0" r="9.0" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="2.4" opacity="1"/>
+<circle cx="300.0" cy="240.0" r="13.0" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="2.4" opacity="1"/>
+<line x1="480.0" y1="190.0" x2="480.0" y2="164.0" stroke="#8c3b2e" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<circle cx="480.0" cy="158.0" r="9.0" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="2.4" opacity="1"/>
+<circle cx="480.0" cy="190.0" r="13.0" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="2.4" opacity="1"/>
+<line x1="660.0" y1="250.0" x2="660.0" y2="224.0" stroke="#8c3b2e" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<circle cx="660.0" cy="218.0" r="9.0" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="2.4" opacity="1"/>
+<circle cx="660.0" cy="250.0" r="13.0" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="2.4" opacity="1"/>
+<line x1="790.0" y1="210.0" x2="790.0" y2="184.0" stroke="#8c3b2e" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<circle cx="790.0" cy="178.0" r="9.0" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="2.4" opacity="1"/>
+<circle cx="790.0" cy="210.0" r="13.0" fill="#fbfaf8" stroke="#8c3b2e" stroke-width="2.4" opacity="1"/>
+<text x="120.0" y="132.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#8c3b2e" font-weight="700" text-anchor="start" opacity="1" letter-spacing="1.3">AS IT RUNS TODAY</text>
+<text x="120.0" y="320.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1" font-style="italic">five valves, three kinks, nine days — the robot only turns the first valve faster</text>
+<path d="M 120 430 L 820 430" fill="none" stroke="#cdc7ba" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 120 430 L 820 430" fill="none" stroke="#fbfaf8" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 120 430 L 820 430" fill="none" stroke="#e6e0d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="10 12"/>
+<line x1="470.0" y1="430.0" x2="470.0" y2="404.0" stroke="#2f5d3a" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<circle cx="470.0" cy="398.0" r="9.0" fill="#fbfaf8" stroke="#2f5d3a" stroke-width="2.4" opacity="1"/>
+<circle cx="470.0" cy="430.0" r="13.0" fill="#fbfaf8" stroke="#2f5d3a" stroke-width="2.4" opacity="1"/>
+<text x="120.0" y="372.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#2f5d3a" font-weight="700" text-anchor="start" opacity="1" letter-spacing="1.3">THE SAME WORK, REDESIGNED</text>
+<text x="120.0" y="486.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1" font-style="italic">one valve, no kinks — the queue went away because the valves were removed, not automated</text>
+<line x1="92.0" y1="154.8" x2="92.0" y2="162.8" stroke="#1f3a5f" stroke-width="1.6" stroke-linecap="round" opacity="1"/>
+<circle cx="92.0" cy="153.2" r="2.4" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="80.0" y="162.8" width="24.0" height="20.0" rx="4.800000000000001" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="87.6" cy="171.6" r="2.2" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="96.4" cy="171.6" r="2.2" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="82.4" y="187.6" width="19.2" height="14.4" rx="4.0" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<line x1="92.0" y1="394.8" x2="92.0" y2="402.8" stroke="#2f5d3a" stroke-width="1.6" stroke-linecap="round" opacity="1"/>
+<circle cx="92.0" cy="393.2" r="2.4" fill="#2f5d3a" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="80.0" y="402.8" width="24.0" height="20.0" rx="4.800000000000001" fill="#2f5d3a" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="87.6" cy="411.6" r="2.2" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="96.4" cy="411.6" r="2.2" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="82.4" y="427.6" width="19.2" height="14.4" rx="4.0" fill="#2f5d3a" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="200.0" y="178.0" width="22.0" height="16.0" rx="2" fill="#f3dcc8" stroke="#8c3b2e" stroke-width="1" opacity="0.9"/>
+<rect x="340.0" y="178.0" width="22.0" height="16.0" rx="2" fill="#f3dcc8" stroke="#8c3b2e" stroke-width="1" opacity="0.9"/>
+<rect x="520.0" y="178.0" width="22.0" height="16.0" rx="2" fill="#f3dcc8" stroke="#8c3b2e" stroke-width="1" opacity="0.9"/>
+<rect x="610.0" y="178.0" width="22.0" height="16.0" rx="2" fill="#f3dcc8" stroke="#8c3b2e" stroke-width="1" opacity="0.9"/>
+<rect x="700.0" y="178.0" width="22.0" height="16.0" rx="2" fill="#f3dcc8" stroke="#8c3b2e" stroke-width="1" opacity="0.9"/>
+<rect x="220.0" y="418.0" width="22.0" height="16.0" rx="2" fill="#d9e8da" stroke="#2f5d3a" stroke-width="1" opacity="0.9"/>
+<rect x="330.0" y="418.0" width="22.0" height="16.0" rx="2" fill="#d9e8da" stroke="#2f5d3a" stroke-width="1" opacity="0.9"/>
+<rect x="600.0" y="418.0" width="22.0" height="16.0" rx="2" fill="#d9e8da" stroke="#2f5d3a" stroke-width="1" opacity="0.9"/>
+<rect x="700.0" y="418.0" width="22.0" height="16.0" rx="2" fill="#d9e8da" stroke="#2f5d3a" stroke-width="1" opacity="0.9"/>
+<text x="56.0" y="600.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1" font-style="italic">Illustrative. The kinks are the approvals; automating the mouth of the pipe does not straighten it.</text>
+<text x="944.0" y="600.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="600" text-anchor="end" opacity="1" letter-spacing="1.3">Transformation Tycoon</text>
 </svg>

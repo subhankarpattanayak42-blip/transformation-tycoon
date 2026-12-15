@@ -1,38 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-label="A four tier pyramid with data at the base and use cases at the apex">
-<rect width="1000" height="600" fill="#fbfaf8"/>
-<text x="56.0" y="52.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="26" fill="#16181d" font-weight="700" text-anchor="start">Foundation before intelligence</text>
-<text x="56.0" y="78.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#6d8299" font-weight="400" text-anchor="start">the apex is the cheapest part and the last to be built</text>
-<path d="M 170 476 L 224 399 L 576 399 L 630 476 Z" fill="#38506b" stroke="#fbfaf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.96"/>
-<text x="400.0" y="444.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#fbfaf8" font-weight="700" text-anchor="middle" letter-spacing="1.2">DATA</text>
-<path d="M 224 399 L 278 322 L 522 322 L 576 399 Z" fill="#6d8299" stroke="#fbfaf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.96"/>
-<text x="400.0" y="367.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#fbfaf8" font-weight="700" text-anchor="middle" letter-spacing="1.2">INTEGRATION</text>
-<path d="M 278 322 L 332 245 L 468 245 L 522 322 Z" fill="#a15c1f" stroke="#fbfaf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.96"/>
-<text x="400.0" y="290.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#fbfaf8" font-weight="700" text-anchor="middle" letter-spacing="1.2">GOVERNANCE</text>
-<path d="M 332 245 L 386 168 L 414 168 L 468 245 Z" fill="#1f3a5f" stroke="#fbfaf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.96"/>
-<text x="400.0" y="219.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#fbfaf8" font-weight="700" text-anchor="middle" letter-spacing="0.4">USE CASES</text>
-<circle cx="700.0" cy="423.0" r="6.0" fill="#38506b" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="716.0" y="428.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="13.5" fill="#16181d" font-weight="700" text-anchor="start">Data</text>
-<text x="716.0" y="447.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="start">one definition of a customer, a cost, an order</text>
-<circle cx="700.0" cy="347.0" r="6.0" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="716.0" y="352.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="13.5" fill="#16181d" font-weight="700" text-anchor="start">Integration</text>
-<text x="716.0" y="371.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="start">systems that can exchange state</text>
-<circle cx="700.0" cy="271.0" r="6.0" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="716.0" y="276.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="13.5" fill="#16181d" font-weight="700" text-anchor="start">Governance</text>
-<text x="716.0" y="295.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="start">who may act, on what, within what limit</text>
-<circle cx="700.0" cy="195.0" r="6.0" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="716.0" y="200.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="13.5" fill="#16181d" font-weight="700" text-anchor="start">Use cases</text>
-<text x="716.0" y="219.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="start">the demo everyone wants</text>
-<path d="M 110 470 L 110 210" fill="none" stroke="#a15c1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="8 6"/>
-<path d="M 103 220 l 7 -12 l 7 12" fill="none" stroke="#a15c1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<text x="96" y="345" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#a15c1f" transform="rotate(-90 96 345)" text-anchor="middle">spend in this direction</text>
-<line x1="400.0" y1="119.3" x2="400.0" y2="124.7" stroke="#6d8299" stroke-width="0.9" stroke-linecap="round"/>
-<circle cx="400.0" cy="118.4" r="1.5" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
-<rect x="392.4" y="124.7" width="15.3" height="12.6" rx="2.7" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
-<circle cx="397.3" cy="131.0" r="1.4" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
-<circle cx="402.7" cy="131.0" r="1.4" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
-<rect x="393.7" y="139.1" width="12.6" height="9.9" rx="2.25" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="400.0" y="528.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a15c1f" font-weight="600" text-anchor="middle">an agent inherits the quality of every layer beneath it</text>
-<line x1="56.0" y1="558.0" x2="944.0" y2="558.0" stroke="#e9eef4" stroke-width="1.3" stroke-linecap="round"/>
-<text x="56.0" y="580.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">Schematic of the dependency order, not of any particular vendor stack.</text>
-<text x="944.0" y="580.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="600" text-anchor="end" letter-spacing="1.3">Transformation Tycoon</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="A glowing AI node on a scaffold platform above a brick wall with missing bricks">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f4ee"/><stop offset="1" stop-color="#eef2f7"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd3e6"/><stop offset="1" stop-color="#7ea3c4"/></linearGradient><linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7dae8"/></linearGradient><linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ea3c4"/><stop offset="1" stop-color="#4a6f94"/></linearGradient></defs>
+<rect width="1000" height="640" fill="url(#sky)"/>
+<text x="56.0" y="54.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="25" fill="#16181d" font-weight="700" text-anchor="start" opacity="1">Built on what is already there</text>
+<text x="56.0" y="79.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1">the higher the ambition, the more the base is asked to carry</text>
+<rect x="0.0" y="548.0" width="1000.0" height="92.0" rx="0" fill="#e6e3da" stroke="none" stroke-width="1.5" opacity="1"/>
+<line x1="0.0" y1="548.0" x2="1000.0" y2="548.0" stroke="#cfc9bb" stroke-width="1.8" stroke-linecap="round" opacity="1"/>
+<rect x="240.0" y="522.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="304.0" y="522.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="368.0" y="522.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="432.0" y="522.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="496.0" y="522.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="560.0" y="522.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="272.0" y="494.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="400.0" y="494.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="464.0" y="494.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="528.0" y="494.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="592.0" y="494.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="240.0" y="466.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="304.0" y="466.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="368.0" y="466.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="496.0" y="466.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="560.0" y="466.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="272.0" y="438.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="336.0" y="438.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="400.0" y="438.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="464.0" y="438.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="528.0" y="438.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="240.0" y="410.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="304.0" y="410.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="432.0" y="410.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="496.0" y="410.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="560.0" y="410.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="272.0" y="382.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="336.0" y="382.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="400.0" y="382.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="464.0" y="382.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="592.0" y="382.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="240.0" y="354.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="368.0" y="354.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="432.0" y="354.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="496.0" y="354.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="560.0" y="354.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="272.0" y="326.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="336.0" y="326.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="400.0" y="326.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="464.0" y="326.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="528.0" y="326.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="592.0" y="326.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="240.0" y="298.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="304.0" y="298.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="368.0" y="298.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="432.0" y="298.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="496.0" y="298.0" width="60.0" height="24.0" rx="2" fill="#cdc5b4" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<rect x="560.0" y="298.0" width="60.0" height="24.0" rx="2" fill="#d5cdbd" stroke="none" stroke-width="1.5" opacity="0.96"/>
+<path d="M 470 320 L 452 372 L 470 404 L 448 452 L 464 500 L 452 548" fill="none" stroke="#8f8776" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="7 5"/>
+<rect x="330.0" y="296.0" width="250.0" height="13.0" rx="3" fill="#8a7f6d" stroke="none" stroke-width="1.5" opacity="1"/>
+<line x1="348.0" y1="309.0" x2="348.0" y2="320.0" stroke="#8a7f6d" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<line x1="562.0" y1="309.0" x2="562.0" y2="320.0" stroke="#8a7f6d" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<line x1="348.0" y1="309.0" x2="300.0" y2="430.0" stroke="#8a7f6d" stroke-width="4" stroke-linecap="round" opacity="1" stroke-dasharray="1 0"/>
+<line x1="562.0" y1="309.0" x2="610.0" y2="430.0" stroke="#8a7f6d" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<circle cx="455.0" cy="246.0" r="54.0" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="0.12"/>
+<circle cx="455.0" cy="246.0" r="34.0" fill="#f6e6c9" stroke="#a15c1f" stroke-width="2" opacity="1"/>
+<circle cx="455.0" cy="274.0" r="27.9" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="0.12"/>
+<line x1="455.0" y1="255.9" x2="455.0" y2="264.1" stroke="#1f3a5f" stroke-width="1.64" stroke-linecap="round" opacity="1"/>
+<circle cx="455.0" cy="254.3" r="2.5" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="442.7" y="264.1" width="24.6" height="20.5" rx="4.92" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="450.5" cy="273.1" r="2.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="459.5" cy="273.1" r="2.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="445.2" y="289.5" width="19.7" height="14.8" rx="4.1" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="455.0" y="168.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">what the board was shown</text>
+<circle cx="800.0" cy="437.6" r="13.8" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<path d="M 780.45 458.3 q 19.549999999999997 -8 39.099999999999994 0 l 0 39.099999999999994 l -39.099999999999994 0 Z" fill="#1f3a5f" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="792.0" y1="497.4" x2="787.4" y2="548.0" stroke="#1f3a5f" stroke-width="5.175" stroke-linecap="round" opacity="1"/>
+<line x1="808.0" y1="497.4" x2="812.6" y2="548.0" stroke="#1f3a5f" stroke-width="5.175" stroke-linecap="round" opacity="1"/>
+<path d="M 819.55 462.9 q 23.0 -6.8999999999999995 25.299999999999997 -27.599999999999998" fill="none" stroke="#1f3a5f" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="800.0" y="578.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">the team that has to run it</text>
+<line x1="120.0" y1="470.0" x2="322.0" y2="476.0" stroke="#6d8299" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<circle cx="322.0" cy="476.0" r="2.2" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="126.0" y="474.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#6d8299" font-weight="500" text-anchor="start" opacity="1">a wall nobody re-pointed</text>
+<line x1="700.0" y1="300.0" x2="570.0" y2="302.0" stroke="#6d8299" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+<circle cx="570.0" cy="302.0" r="2.2" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="706.0" y="304.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#6d8299" font-weight="500" text-anchor="start" opacity="1">a platform, not a foundation</text>
+<text x="56.0" y="620.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1" font-style="italic">Illustrative metaphor. Ambition is additive; the base it sits on is not.</text>
+<text x="944.0" y="620.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="600" text-anchor="end" opacity="1" letter-spacing="1.3">Transformation Tycoon</text>
 </svg>
