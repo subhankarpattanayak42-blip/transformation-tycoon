@@ -20,6 +20,10 @@
   .gal img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:block}
   .gal figcaption{font-size:12.5px;color:var(--muted);line-height:1.55;margin-top:9px}
   .gal figcaption b{color:var(--ink);font-weight:600}
+  .sub{font-family:var(--serif);font-size:17px;color:var(--navy);margin:30px 0 10px;letter-spacing:.01em}
+  .obj{margin:0 0 6px;padding-left:20px;font-size:14.5px;color:#3c4756;line-height:1.62}
+  .obj li{margin-bottom:8px}
+  .fine{font-size:13px;color:var(--muted);margin:0 0 4px;max-width:70ch}
   .scope{background:var(--tint-warm);border-left:3px solid var(--accent-2);padding:16px 20px;
     border-radius:0 8px 8px 0;margin:26px 0;font-size:14px;line-height:1.6}
   @media (max-width:820px){.gal{grid-template-columns:1fr}}
@@ -37,6 +41,7 @@
       <a href="showcase.html#case">Case study</a>
       <a href="hr-simulation.html">HR simulation</a>
       <a href="course-outline.html" aria-current="page">Course outline</a>
+      <a href="course-outline.html#outcomes">Outcomes</a>
       <a href="crossword.html">Crossword</a>
       <a href="index.html">Submission pack</a>
       <a class="nav-play" href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">Play&nbsp;&nearr;</a>
@@ -57,8 +62,78 @@
     </dl>
   </section>
 
+  <section class="wrap" id="outcomes">
+    <h2><span class="num">01</span> Objectives and learning outcomes</h2>
+    <p>Written first, because the pedagogy is only defensible once you know what a student must be able to do at the end. The difference matters: an <b>objective</b> is what the course sets out to do; an <b>outcome</b> is what a student can demonstrably do, phrased so that an artefact can prove it.</p>
+
+    <h3 class="sub">Course objectives</h3>
+    <ul class="obj">
+      <li>Put a live transformation decision in front of students before any framework is offered, so that the framework later arrives as an explanation of something they have already felt.</li>
+      <li>Make the cost of sequencing visible — technical debt, drift and compounding — through play rather than assertion.</li>
+      <li>Move assessment off recall and onto artefacts a board would actually read.</li>
+      <li>Leave students able to hold a position under cross-examination and to revise it in public when the evidence changes.</li>
+    </ul>
+
+    <h3 class="sub">Course learning outcomes</h3>
+    <p class="fine">Each outcome sits at <b>analyse, evaluate or create</b> on Bloom's taxonomy, following the note's point about postgraduate level. Nothing here is assessed at remember or understand — that is what the ungraded crossword is for.</p>
+
+    <table class="outline-table">
+      <thead>
+        <tr><th style="width:64px">CLO</th><th>On completion, the student can</th><th style="width:150px">Bloom level</th><th style="width:120px">Taught in</th><th style="width:190px">Evidenced by</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="sess">CLO 1</td>
+          <td><b>Analyse</b> a legacy estate and name the liabilities — age, coupling, duplication — that constrain what AI can be added.</td>
+          <td>Analyse <i>(differentiate, map)</i></td>
+          <td>M1 · 1–2</td>
+          <td class="artefact">Estate map with three liabilities named</td>
+        </tr>
+        <tr>
+          <td class="sess">CLO 2</td>
+          <td><b>Evaluate</b> two or more sequencing strategies against a fixed budget, and defend the order rather than the outcome.</td>
+          <td>Evaluate <i>(compare, judge)</i></td>
+          <td>M1 · 3 — M2 · 4</td>
+          <td class="artefact">Sequencing memo; round-by-round debt ledger</td>
+        </tr>
+        <tr>
+          <td class="sess">CLO 3</td>
+          <td><b>Diagnose</b> where AI bolted onto an unchanged process adds cost without removing the queue.</td>
+          <td>Analyse <i>(diagnose)</i></td>
+          <td>M2 · 5–6</td>
+          <td class="artefact">Path chosen with three explicit assumptions; debt forecast</td>
+        </tr>
+        <tr>
+          <td class="sess">CLO 4</td>
+          <td><b>Design</b> a delegation boundary for an agent: what it may decide, what it may not, and what oversight remains.</td>
+          <td>Create <i>(design, specify)</i></td>
+          <td>M3 · 7–8</td>
+          <td class="artefact">Agent-adoption boundary; governance overlay</td>
+        </tr>
+        <tr>
+          <td class="sess">CLO 5</td>
+          <td><b>Construct</b> a board-grade investment case with the numbers that matter and the assumptions exposed to challenge.</td>
+          <td>Create <i>(construct, defend)</i></td>
+          <td>M4 · 9–10</td>
+          <td class="artefact">Two-page board paper; defence and revised sequence</td>
+        </tr>
+        <tr>
+          <td class="sess">CLO 6</td>
+          <td><b>Assess</b> their own team's contribution and revise a stated position once the evidence contradicts it.</td>
+          <td>Evaluate <i>(appraise, revise)</i></td>
+          <td>Throughout</td>
+          <td class="artefact">Peer assessment; sealed hypothesis opened in session 10</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="scope">
+      <b>Constructive alignment.</b> Every CLO names the artefact that proves it, and every session names the artefact it produces. If a session's artefact cannot evidence any CLO above, that session is either mis-aimed or the CLO is missing — which is the check this table exists to make possible.
+    </div>
+  </section>
+
   <section class="wrap" id="outline">
-    <h2><span class="num">01</span> The outline</h2>
+    <h2><span class="num">02</span> The outline</h2>
     <p>Four movements. Students diagnose an estate before they are allowed to buy anything, decide a sequence before they see a framework, build against it, and then defend it to a board that is not sympathetic.</p>
 
     <table class="outline-table">
@@ -111,7 +186,7 @@
         <tr>
           <td class="sess">M3 · 8</td>
           <td><b>Data, trust and the operating model.</b> The Odia and English case videos are played side by side; the same failure, two audiences.</td>
-          <td><a href="showcase.html#videos">Videos</a> (EN + BN); case teaching note</td>
+          <td><a href="showcase.html#videos">Videos</a> (EN + OR); case teaching note</td>
           <td class="artefact">A governance overlay on their estate map</td>
         </tr>
         <tr>
@@ -137,7 +212,7 @@
   </section>
 
   <section class="wrap" id="images">
-    <h2><span class="num">02</span> Teaching images</h2>
+    <h2><span class="num">03</span> Teaching images</h2>
     <p>Six scenes from one story. Meera is three weeks into an AI programme, Raj is the CIO who has patched this estate before, and Juno is the agent they are deploying. Students meet the same three people in every scene, so the argument arrives as something that happens to someone rather than as a chart.</p>
 
     <div class="gal">
@@ -169,7 +244,7 @@
   </section>
 
   <section class="wrap" id="fit">
-    <h2><span class="num">03</span> Where this sits in the course</h2>
+    <h2><span class="num">04</span> Where this sits in the course</h2>
     <p>The ten sessions are a self-contained module. They assume no coding background and no prior AI coursework, and they can be run as a stand-alone elective or dropped into a broader IT-management syllabus between the strategy and the operations blocks.</p>
     <p class="pull">Assessment is on artefacts: sequencing memos, debt ledgers, a board paper. A student who memorises the framework but cannot defend a sequence will not pass.</p>
     <div class="btn-row">
