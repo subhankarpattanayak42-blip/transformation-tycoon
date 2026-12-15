@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crossword — Transformation Tycoon</title>
+<style>
+  :root{
+    --paper:#faf7f2; --ink:#16181d; --navy:#1f3a5f; --gold:#a15c1f;
+    --slate:#6d8299; --mist:#e9eef4; --line:#d7cfc0; --green:#2f5d3a; --rust:#8c3b2e;
+    --serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6}
+  header{border-bottom:1px solid var(--line);background:#fff}
+  .bar{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .brand{font-family:var(--serif);font-weight:700;font-size:16px;color:var(--navy);text-decoration:none;letter-spacing:.02em}
+  .bar nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+  .bar nav a{color:var(--slate);text-decoration:none;font-size:13.5px}
+  .bar nav a:hover{color:var(--navy)}
+  main{max-width:1080px;margin:0 auto;padding:34px 24px 80px}
+  h1{font-family:var(--serif);font-size:32px;margin:0 0 6px;letter-spacing:-.01em}
+  .lede{color:var(--slate);margin:0 0 6px;font-size:15px}
+  .badge{display:inline-block;background:var(--mist);color:var(--navy);border-radius:999px;
+         padding:3px 11px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+  .layout{margin-top:26px}
+  .layout > div:first-child{width:max-content;max-width:100%}
+  .clues{margin-top:34px}
+
+  #grid{display:grid;gap:0;border:2.5px solid var(--navy);background:#fff;width:max-content}
+  .cell{position:relative;width:31px;height:31px;background:#fff;border:.5px solid #b9c6d4}
+  .cell.block{background:var(--navy);border:.5px solid var(--navy)}
+  .cell .num{position:absolute;top:1px;left:2px;font-size:8.5px;color:var(--slate);font-weight:700;pointer-events:none}
+  .cell input{width:100%;height:100%;border:0;background:transparent;text-align:center;
+              font-family:var(--sans);font-size:16px;font-weight:600;color:var(--navy);
+              text-transform:uppercase;caret-color:transparent;outline:none;padding:0}
+  .cell.active{background:#fdf3e0}
+  .cell.inset{background:#eef2f8}
+  .cell input.ok{color:var(--green)}
+  .cell input.bad{color:var(--rust)}
+  .cell.revealed input{color:var(--gold)}
+
+  .tools{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 0;align-items:center}
+  button{font-family:var(--sans);font-size:13px;font-weight:600;padding:8px 14px;border-radius:8px;
+         border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+  button:hover{border-color:var(--navy)}
+  button.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+  button.ghost{background:transparent}
+  .progress{font-size:13px;color:var(--slate);margin-left:auto}
+  .progress b{color:var(--navy)}
+
+  .clues{display:grid;grid-template-columns:1fr 1fr;gap:34px 48px}
+  @media (max-width:620px){.clues{grid-template-columns:1fr}}
+  .clues h2{font-family:var(--serif);font-size:15px;letter-spacing:.1em;text-transform:uppercase;
+            color:var(--gold);margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  ol{list-style:none;margin:0;padding:0;font-size:13.8px}
+  li{display:flex;gap:9px;padding:5px 7px;border-radius:6px;cursor:pointer}
+  li:hover{background:var(--mist)}
+  li.on{background:#fdf3e0}
+  li .n{font-weight:700;color:var(--navy);min-width:20px}
+  li.done .n::after{content:' ✓';color:var(--green)}
+  li.done{color:var(--slate)}
+  .note{margin-top:34px;padding:16px 18px;border-left:3px solid var(--gold);background:#fff;
+        font-size:13.5px;color:#4a5666}
+  footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--slate);font-size:12px}
+  @media print{
+    .bar nav,.tools,.badge{display:none}
+    body{background:#fff}
+    .cell input{color:#000}
+  }
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="index.html">Transformation&nbsp;Tycoon</a>
+  <nav>
+    <a href="index.html">Submission pack</a>
+    <a href="course-outline.html">Course outline</a>
+    <a href="case.html">Case</a>
+    <a href="teaching-note.html">Teaching note</a>
+    <a href="crossword.html">Crossword</a>
+    <a href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">Play&nbsp;&nearr;</a>
+  </nav>
+</div></header>
+
+<main>
+  <h1>The vocabulary crossword</h1>
+  <p class="lede">Sixteen words from the module, cross-checked against each other.</p>
+  <span class="badge">Practice · ungraded</span>
+
+  <div class="layout">
+    <div>
+      <div id="grid"></div>
+      <div class="tools">
+        <button class="primary" id="check">Check</button>
+        <button id="letter">Reveal letter</button>
+        <button id="word">Reveal word</button>
+        <button class="ghost" id="clear">Clear</button>
+        <span class="progress"><b id="filled">0</b> / <span id="total">0</span> letters</span>
+      </div>
+    </div>
+
+    <div class="clues">
+      <div><h2>Across</h2><ol id="across"></ol></div>
+      <div><h2>Down</h2><ol id="down"></ol></div>
+    </div>
+  </div>
+
+  <div class="note">
+    Nothing here is marked. Type a letter and it is checked against the crossing word, not against a score —
+    so a wrong answer shows up as a clash with its neighbour rather than as a grade.
+  </div>
+</main>
+
+<footer>Transformation Tycoon · practice material · IMI Bhubaneswar</footer>
+
+<script>
+const D = {"w": 12, "h": 21, "cells": {"0,8": {"ch": "M", "num": 1}, "0,10": {"ch": "W", "num": 2}, "1,3": {"ch": "A", "num": 3}, "1,8": {"ch": "O", "num": null}, "1,10": {"ch": "O", "num": null}, "2,1": {"ch": "L", "num": 4}, "2,2": {"ch": "E", "num": null}, "2,3": {"ch": "G", "num": null}, "2,4": {"ch": "A", "num": null}, "2,5": {"ch": "C", "num": null}, "2,6": {"ch": "Y", "num": null}, "2,8": {"ch": "D", "num": null}, "2,10": {"ch": "R", "num": null}, "3,3": {"ch": "E", "num": null}, "3,8": {"ch": "E", "num": null}, "3,10": {"ch": "K", "num": null}, "4,3": {"ch": "N", "num": null}, "4,8": {"ch": "R", "num": null}, "4,10": {"ch": "F", "num": null}, "5,1": {"ch": "D", "num": 5}, "5,2": {"ch": "A", "num": 6}, "5,3": {"ch": "T", "num": null}, "5,4": {"ch": "A", "num": null}, "5,8": {"ch": "N", "num": null}, "5,10": {"ch": "L", "num": null}, "6,2": {"ch": "U", "num": null}, "6,7": {"ch": "P", "num": 7}, "6,8": {"ch": "I", "num": null}, "6,9": {"ch": "L", "num": null}, "6,10": {"ch": "O", "num": null}, "6,11": {"ch": "T", "num": null}, "7,2": {"ch": "D", "num": null}, "7,6": {"ch": "R", "num": 8}, "7,8": {"ch": "S", "num": null}, "7,10": {"ch": "W", "num": null}, "8,1": {"ch": "P", "num": 9}, "8,2": {"ch": "I", "num": null}, "8,3": {"ch": "P", "num": null}, "8,4": {"ch": "E", "num": null}, "8,5": {"ch": "L", "num": null}, "8,6": {"ch": "I", "num": null}, "8,7": {"ch": "N", "num": null}, "8,8": {"ch": "E", "num": null}, "9,2": {"ch": "T", "num": null}, "9,6": {"ch": "S", "num": null}, "10,5": {"ch": "S", "num": 10}, "10,6": {"ch": "K", "num": null}, "10,7": {"ch": "I", "num": 11}, "10,8": {"ch": "L", "num": null}, "10,9": {"ch": "L", "num": null}, "11,7": {"ch": "N", "num": null}, "12,1": {"ch": "F", "num": 12}, "12,2": {"ch": "O", "num": null}, "12,3": {"ch": "U", "num": null}, "12,4": {"ch": "N", "num": null}, "12,5": {"ch": "D", "num": null}, "12,6": {"ch": "A", "num": null}, "12,7": {"ch": "T", "num": null}, "12,8": {"ch": "I", "num": null}, "12,9": {"ch": "O", "num": null}, "12,10": {"ch": "N", "num": null}, "13,7": {"ch": "E", "num": null}, "14,1": {"ch": "O", "num": 13}, "14,2": {"ch": "V", "num": null}, "14,3": {"ch": "E", "num": null}, "14,4": {"ch": "R", "num": null}, "14,5": {"ch": "S", "num": null}, "14,6": {"ch": "I", "num": null}, "14,7": {"ch": "G", "num": null}, "14,8": {"ch": "H", "num": null}, "14,9": {"ch": "T", "num": null}, "15,7": {"ch": "R", "num": null}, "16,2": {"ch": "D", "num": 14}, "16,3": {"ch": "E", "num": null}, "16,4": {"ch": "L", "num": null}, "16,5": {"ch": "E", "num": null}, "16,6": {"ch": "G", "num": null}, "16,7": {"ch": "A", "num": null}, "16,8": {"ch": "T", "num": null}, "16,9": {"ch": "I", "num": null}, "16,10": {"ch": "O", "num": null}, "16,11": {"ch": "N", "num": null}, "17,7": {"ch": "T", "num": null}, "18,0": {"ch": "A", "num": 15}, "18,1": {"ch": "U", "num": null}, "18,2": {"ch": "T", "num": null}, "18,3": {"ch": "O", "num": null}, "18,4": {"ch": "M", "num": null}, "18,5": {"ch": "A", "num": null}, "18,6": {"ch": "T", "num": null}, "18,7": {"ch": "I", "num": null}, "18,8": {"ch": "O", "num": null}, "18,9": {"ch": "N", "num": null}, "19,7": {"ch": "O", "num": null}, "20,2": {"ch": "G", "num": 16}, "20,3": {"ch": "O", "num": null}, "20,4": {"ch": "V", "num": null}, "20,5": {"ch": "E", "num": null}, "20,6": {"ch": "R", "num": null}, "20,7": {"ch": "N", "num": null}, "20,8": {"ch": "A", "num": null}, "20,9": {"ch": "N", "num": null}, "20,10": {"ch": "C", "num": null}, "20,11": {"ch": "E", "num": null}}, "across": [{"num": 4, "row": 2, "col": 1, "len": 6, "clue": "The estate you inherit and have to carry", "ans": "LEGACY"}, {"num": 5, "row": 5, "col": 1, "len": 4, "clue": "The layer everything above it inherits from", "ans": "DATA"}, {"num": 7, "row": 6, "col": 7, "len": 5, "clue": "A small deployment used to learn, not to prove", "ans": "PILOT"}, {"num": 9, "row": 8, "col": 1, "len": 8, "clue": "The path a change takes from commit to production", "ans": "PIPELINE"}, {"num": 10, "row": 10, "col": 5, "len": 5, "clue": "The capability people need before the tool helps", "ans": "SKILL"}, {"num": 12, "row": 12, "col": 1, "len": 10, "clue": "What has to be built before intelligence is worth buying", "ans": "FOUNDATION"}, {"num": 13, "row": 14, "col": 1, "len": 9, "clue": "What you keep when you hand the work away", "ans": "OVERSIGHT"}, {"num": 14, "row": 16, "col": 2, "len": 10, "clue": "The ladder from autocomplete to a multi-step agent", "ans": "DELEGATION"}, {"num": 15, "row": 18, "col": 0, "len": 10, "clue": "Speeding up a broken process without changing it", "ans": "AUTOMATION"}, {"num": 16, "row": 20, "col": 2, "len": 10, "clue": "Who may act, on what, within what limit", "ans": "GOVERNANCE"}], "down": [{"num": 1, "row": 0, "col": 8, "len": 9, "clue": "To re-point the estate instead of painting over it", "ans": "MODERNISE"}, {"num": 2, "row": 0, "col": 10, "len": 8, "clue": "The process as it actually runs, not as it is drawn", "ans": "WORKFLOW"}, {"num": 3, "row": 1, "col": 3, "len": 5, "clue": "Software that plans and acts across tools", "ans": "AGENT"}, {"num": 6, "row": 5, "col": 2, "len": 5, "clue": "The test that arrives after the quarter closes", "ans": "AUDIT"}, {"num": 8, "row": 7, "col": 6, "len": 4, "clue": "What a register is supposed to list before launch", "ans": "RISK"}, {"num": 11, "row": 10, "col": 7, "len": 11, "clue": "The layer that lets systems exchange state \u2014 the one usually skipped in the rush to AI", "ans": "INTEGRATION"}]};
+
+const gridEl = document.getElementById('grid');
+const cells = {};                 // "r,c" -> {el, input, num}
+const totalLetters = Object.keys(D.cells).length;
+document.getElementById('total').textContent = totalLetters;
+gridEl.style.gridTemplateColumns = `repeat(${D.w}, 31px)`;
+
+// build the grid
+for (let r = 0; r < D.h; r++) {
+  for (let c = 0; c < D.w; c++) {
+    const key = r + ',' + c;
+    const d = D.cells[key];
+    const cell = document.createElement('div');
+    cell.className = 'cell' + (d ? '' : ' block');
+    if (d) {
+      if (d.num) {
+        const n = document.createElement('span');
+        n.className = 'num';
+        n.textContent = d.num;
+        cell.appendChild(n);
+      }
+      const inp = document.createElement('input');
+      inp.maxLength = 1;
+      inp.dataset.key = key;
+      inp.setAttribute('aria-label', `row ${r + 1} column ${c + 1}`);
+      inp.addEventListener('input', onType);
+      inp.addEventListener('keydown', onKey);
+      inp.addEventListener('focus', () => focusCell(r, c));
+      cell.appendChild(inp);
+      cells[key] = { el: cell, input: inp, num: d.num, r, c };
+    }
+    gridEl.appendChild(cell);
+  }
+}
+
+// entries, each with its list of cell keys
+function entryCells(e) {
+  const out = [];
+  for (let i = 0; i < e.len; i++) {
+    const r = e.dir === 'across' ? e.row : e.row + i;
+    const c = e.dir === 'across' ? e.col + i : e.col;
+    out.push(r + ',' + c);
+  }
+  return out;
+}
+const entries = [];
+D.across.forEach(e => entries.push({...e, dir: 'across', cells: entryCells({...e, dir: 'across'})}));
+D.down.forEach(e => entries.push({...e, dir: 'down', cells: entryCells({...e, dir: 'down'})}));
+
+let active = null;            // current entry
+function renderClues() {
+  const draw = (list, target) => {
+    const ol = document.getElementById(target);
+    ol.innerHTML = '';
+    list.forEach(e => {
+      const li = document.createElement('li');
+      li.dataset.num = e.num;
+      li.innerHTML = `<span class="n">${e.num}</span><span>${e.clue}</span>`;
+      li.addEventListener('click', () => selectEntry(e));
+      ol.appendChild(li);
+    });
+  };
+  // build from `entries` so every clue carries its cell keys
+  draw(entries.filter(e => e.dir === 'across'), 'across');
+  draw(entries.filter(e => e.dir === 'down'), 'down');
+}
+renderClues();
+
+function paint() {
+  Object.values(cells).forEach(c => c.el.classList.remove('active', 'inset'));
+  document.querySelectorAll('li').forEach(li => li.classList.remove('on'));
+  if (!active) return;
+  active.cells.forEach(k => cells[k] && cells[k].el.classList.add('active'));
+  document.querySelectorAll('li').forEach(li => {
+    if (+li.dataset.num === active.num &&
+        li.closest('ol').id === (active.dir === 'across' ? 'across' : 'down')) li.classList.add('on');
+  });
+}
+
+function selectEntry(e) {
+  active = e;
+  paint();
+  const first = e.cells.find(k => !cells[k].input.value) || e.cells[0];
+  cells[first].input.focus();
+}
+
+function focusCell(r, c) {
+  const key = r + ',' + c;
+  if (!cells[key]) return;
+  lastKey = key;
+  if (!active || !active.cells.includes(key)) {
+    const e = entries.find(e => e.cells.includes(key));
+    if (e) { active = e; paint(); }
+  }
+}
+
+let lastKey = null;
+function onType(ev) {
+  const inp = ev.target;
+  inp.value = inp.value.replace(/[^a-zA-Z]/g, '').toUpperCase();
+  inp.classList.remove('ok', 'bad', 'revealed');
+  if (inp.value && active) {
+    const i = active.cells.indexOf(inp.dataset.key);
+    for (let j = i + 1; j < active.cells.length; j++) {
+      const nx = cells[active.cells[j]].input;
+      if (!nx.value) { nx.focus(); break; }
+    }
+  }
+  updateProgress();
+}
+
+function onKey(ev) {
+  const [r, c] = ev.target.dataset.key.split(',').map(Number);
+  const move = {ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1]}[ev.key];
+  if (move) {
+    ev.preventDefault();
+    const nk = (r + move[0]) + ',' + (c + move[1]);
+    if (cells[nk]) cells[nk].input.focus();
+    return;
+  }
+  if (ev.key === 'Backspace' && !ev.target.value) {
+    ev.preventDefault();
+    const i = active ? active.cells.indexOf(ev.target.dataset.key) : -1;
+    if (i > 0) { const p = cells[active.cells[i - 1]].input; p.focus(); p.value = ''; }
+  }
+  if (ev.key === 'Tab') {
+    ev.preventDefault();
+    const i = entries.indexOf(active);
+    selectEntry(entries[(i + (ev.shiftKey ? -1 : 1) + entries.length) % entries.length]);
+  }
+  if (ev.key === 'Enter') checkAll();
+}
+
+function updateProgress() {
+  let filled = 0;
+  Object.values(cells).forEach(c => { if (c.input.value) filled++; });
+  document.getElementById('filled').textContent = filled;
+  // mark completed clues
+  entries.forEach(e => {
+    const done = e.cells.every(k => cells[k].input.value);
+    document.querySelectorAll('li').forEach(li => {
+      if (+li.dataset.num === e.num &&
+          li.closest('ol').id === (e.dir === 'across' ? 'across' : 'down')) {
+        li.classList.toggle('done', done);
+      }
+    });
+  });
+}
+
+function checkAll() {
+  Object.entries(cells).forEach(([k, c]) => {
+    if (!c.input.value) return;
+    const correct = c.input.value.toUpperCase() === D.cells[k].ch;
+    c.input.classList.toggle('ok', correct);
+    c.input.classList.toggle('bad', !correct);
+  });
+}
+
+function revealLetter() {
+  const k = lastKey;
+  if (!k || !D.cells[k]) return;
+  const inp = cells[k].input;
+  inp.value = D.cells[k].ch;
+  inp.classList.remove('bad', 'ok');
+  inp.classList.add('revealed');
+  updateProgress();
+}
+
+function revealWord() {
+  if (!active) return;
+  active.cells.forEach(k => {
+    const c = cells[k];
+    c.input.value = D.cells[k].ch;
+    c.input.classList.remove('bad', 'ok');
+    c.input.classList.add('revealed');
+  });
+  updateProgress();
+}
+
+document.getElementById('check').addEventListener('click', checkAll);
+document.getElementById('letter').addEventListener('click', revealLetter);
+document.getElementById('word').addEventListener('click', revealWord);
+document.getElementById('clear').addEventListener('click', () => {
+  Object.values(cells).forEach(c => {
+    c.input.value = '';
+    c.input.classList.remove('ok', 'bad', 'revealed');
+  });
+  updateProgress();
+});
+
+// start on the first across entry
+selectEntry(entries[0]);
+updateProgress();
+</script>
+</body>
+</html>
