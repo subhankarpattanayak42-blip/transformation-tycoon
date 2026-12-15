@@ -1,51 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="Five executive figures seated behind a boardroom table">
-<rect width="1000" height="560" fill="#fbfaf8"/>
-<text x="60.0" y="54.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="27" fill="#16181d" font-weight="700" text-anchor="start">Five seats at the table</text>
-<text x="60.0" y="82.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#6d8299" font-weight="400" text-anchor="start">every team of five holds all five, rotated each round</text>
-<rect x="130.0" y="366.0" width="740.0" height="86.0" rx="16" fill="#e9eef4" stroke="#6d8299" stroke-width="1.5" opacity="1"/>
-<rect x="130.0" y="366.0" width="740.0" height="16.0" rx="8" fill="#dfe7f0" stroke="none" stroke-width="1.5" opacity="1"/>
-<g transform="rotate(-6 340 402)">
-<rect x="310.0" y="390.0" width="60.0" height="26.0" rx="3" fill="#fbfaf8" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
-<line x1="320.0" y1="399.0" x2="356.0" y2="399.0" stroke="#e9eef4" stroke-width="2" stroke-linecap="round"/>
-<line x1="320.0" y1="406.0" x2="344.0" y2="406.0" stroke="#e9eef4" stroke-width="2" stroke-linecap="round"/>
-</g>
-<g transform="rotate(4 500 398)">
-<rect x="470.0" y="386.0" width="60.0" height="26.0" rx="3" fill="#fbfaf8" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
-<line x1="480.0" y1="395.0" x2="516.0" y2="395.0" stroke="#e9eef4" stroke-width="2" stroke-linecap="round"/>
-<line x1="480.0" y1="402.0" x2="504.0" y2="402.0" stroke="#e9eef4" stroke-width="2" stroke-linecap="round"/>
-</g>
-<g transform="rotate(-3 670 404)">
-<rect x="640.0" y="392.0" width="60.0" height="26.0" rx="3" fill="#fbfaf8" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
-<line x1="650.0" y1="401.0" x2="686.0" y2="401.0" stroke="#e9eef4" stroke-width="2" stroke-linecap="round"/>
-<line x1="650.0" y1="408.0" x2="674.0" y2="408.0" stroke="#e9eef4" stroke-width="2" stroke-linecap="round"/>
-</g>
-<circle cx="250.0" cy="300.0" r="17.0" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
-<path d="M 216 372 q0 -32 34 -32 q34 0 34 32 Z" fill="#1f3a5f" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="206.0" y="410.0" width="88.0" height="26.0" rx="5" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="250.0" y="428.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#fbfaf8" font-weight="700" text-anchor="middle" letter-spacing="1.2">CEO</text>
-<text x="250.0" y="486.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="middle">owns the sequence</text>
-<circle cx="375.0" cy="300.0" r="17.0" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
-<path d="M 341 372 q0 -32 34 -32 q34 0 34 32 Z" fill="#a15c1f" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="331.0" y="410.0" width="88.0" height="26.0" rx="5" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="375.0" y="428.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#fbfaf8" font-weight="700" text-anchor="middle" letter-spacing="1.2">CFO</text>
-<text x="375.0" y="486.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="middle">owns the money</text>
-<circle cx="500.0" cy="300.0" r="17.0" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
-<path d="M 466 372 q0 -32 34 -32 q34 0 34 32 Z" fill="#6d8299" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="456.0" y="410.0" width="88.0" height="26.0" rx="5" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="500.0" y="428.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#fbfaf8" font-weight="700" text-anchor="middle" letter-spacing="1.2">CIO</text>
-<text x="500.0" y="486.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="middle">owns the estate</text>
-<circle cx="625.0" cy="300.0" r="17.0" fill="#2f5d3a" stroke="none" stroke-width="1.5" opacity="1"/>
-<path d="M 591 372 q0 -32 34 -32 q34 0 34 32 Z" fill="#2f5d3a" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="581.0" y="410.0" width="88.0" height="26.0" rx="5" fill="#2f5d3a" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="625.0" y="428.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#fbfaf8" font-weight="700" text-anchor="middle" letter-spacing="1.2">COO</text>
-<text x="625.0" y="486.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="middle">owns the process</text>
-<circle cx="750.0" cy="300.0" r="17.0" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
-<path d="M 716 372 q0 -32 34 -32 q34 0 34 32 Z" fill="#8c3b2e" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<rect x="706.0" y="410.0" width="88.0" height="26.0" rx="5" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="750.0" y="428.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#fbfaf8" font-weight="700" text-anchor="middle" letter-spacing="1.2">CHRO</text>
-<text x="750.0" y="486.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="middle">owns the people</text>
-<text x="500.0" y="524.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#6d8299" font-weight="400" text-anchor="middle" font-style="italic">a student argues from a seat they did not choose</text>
-<line x1="60.0" y1="516.0" x2="940.0" y2="516.0" stroke="#e9eef4" stroke-width="1.4" stroke-linecap="round"/>
-<text x="60.0" y="538.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">Role rotation is the mechanism that forces peer teaching.</text>
-<text x="940.0" y="538.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="600" text-anchor="end" letter-spacing="1.4">Transformation Tycoon</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-label="Four rungs from autocomplete to multi-step agents, with oversight falling as blast radius rises">
+<rect width="1000" height="600" fill="#fbfaf8"/>
+<text x="56.0" y="52.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="26" fill="#16181d" font-weight="700" text-anchor="start">The delegation ladder</text>
+<text x="56.0" y="78.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#6d8299" font-weight="400" text-anchor="start">each rung buys throughput and spends oversight</text>
+<rect x="130.0" y="452.0" width="420.0" height="68.0" rx="10" fill="#fbfaf8" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
+<rect x="130.0" y="452.0" width="7.0" height="68.0" rx="3" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="156.0" y="479.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="15" fill="#16181d" font-weight="700" text-anchor="start">Autocomplete</text>
+<text x="156.0" y="497.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="start">predicts the next token</text>
+<text x="156.0" y="513.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#1f3a5f" font-weight="600" text-anchor="start">you read every line</text>
+<circle cx="460.0" cy="486.5" r="6.8" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<path d="M 447.5 500.0 q0 -24 12.5 -24 q12.5 0 12.5 24 Z" fill="#1f3a5f" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="502.0" y1="457.6" x2="502.0" y2="462.4" stroke="#1f3a5f" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="502.0" cy="456.8" r="1.4" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="495.2" y="462.4" width="13.6" height="11.2" rx="2.4000000000000004" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="499.6" cy="468.0" r="1.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="504.4" cy="468.0" r="1.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="496.4" y="475.2" width="11.2" height="8.8" rx="2.0" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="108.0" cy="486.0" r="11.0" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="108.0" y="490.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#fbfaf8" font-weight="700" text-anchor="middle">1</text>
+<path d="M 550 486 l 44 0" fill="none" stroke="#e9eef4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="4 4"/>
+<rect x="208.0" y="368.0" width="420.0" height="68.0" rx="10" fill="#fbfaf8" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
+<rect x="208.0" y="368.0" width="7.0" height="68.0" rx="3" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="234.0" y="395.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="15" fill="#16181d" font-weight="700" text-anchor="start">Assistant</text>
+<text x="234.0" y="413.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="start">drafts a function on request</text>
+<text x="234.0" y="429.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="600" text-anchor="start">you review the change</text>
+<circle cx="538.0" cy="402.5" r="6.8" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<path d="M 525.5 416.0 q0 -24 12.5 -24 q12.5 0 12.5 24 Z" fill="#1f3a5f" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="580.0" y1="373.6" x2="580.0" y2="378.4" stroke="#6d8299" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="580.0" cy="372.8" r="1.4" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="573.2" y="378.4" width="13.6" height="11.2" rx="2.4000000000000004" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="577.6" cy="384.0" r="1.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="582.4" cy="384.0" r="1.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="574.4" y="391.2" width="11.2" height="8.8" rx="2.0" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="186.0" cy="402.0" r="11.0" fill="#6d8299" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="186.0" y="406.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#fbfaf8" font-weight="700" text-anchor="middle">2</text>
+<path d="M 628 402 l 44 0" fill="none" stroke="#e9eef4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="4 4"/>
+<rect x="286.0" y="284.0" width="420.0" height="68.0" rx="10" fill="#fbfaf8" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
+<rect x="286.0" y="284.0" width="7.0" height="68.0" rx="3" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="312.0" y="311.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="15" fill="#16181d" font-weight="700" text-anchor="start">Agent, one task</text>
+<text x="312.0" y="329.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="start">runs a step, then stops</text>
+<text x="312.0" y="345.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#a15c1f" font-weight="600" text-anchor="start">you check the outcome</text>
+<circle cx="616.0" cy="318.5" r="6.8" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<path d="M 603.5 332.0 q0 -24 12.5 -24 q12.5 0 12.5 24 Z" fill="#1f3a5f" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="658.0" y1="289.6" x2="658.0" y2="294.4" stroke="#a15c1f" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="658.0" cy="288.8" r="1.4" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="651.2" y="294.4" width="13.6" height="11.2" rx="2.4000000000000004" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="655.6" cy="300.0" r="1.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="660.4" cy="300.0" r="1.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="652.4" y="307.2" width="11.2" height="8.8" rx="2.0" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="264.0" cy="318.0" r="11.0" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="264.0" y="322.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#fbfaf8" font-weight="700" text-anchor="middle">3</text>
+<path d="M 706 318 l 44 0" fill="none" stroke="#e9eef4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="4 4"/>
+<rect x="364.0" y="200.0" width="420.0" height="68.0" rx="10" fill="#fbfaf8" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
+<rect x="364.0" y="200.0" width="7.0" height="68.0" rx="3" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="390.0" y="227.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="15" fill="#16181d" font-weight="700" text-anchor="start">Agent, multi-step</text>
+<text x="390.0" y="245.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8299" font-weight="400" text-anchor="start">plans and acts across tools</text>
+<text x="390.0" y="261.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8c3b2e" font-weight="600" text-anchor="start">you bound the blast radius</text>
+<circle cx="694.0" cy="234.5" r="6.8" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<path d="M 681.5 248.0 q0 -24 12.5 -24 q12.5 0 12.5 24 Z" fill="#1f3a5f" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="736.0" y1="205.6" x2="736.0" y2="210.4" stroke="#8c3b2e" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="736.0" cy="204.8" r="1.4" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="729.2" y="210.4" width="13.6" height="11.2" rx="2.4000000000000004" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="733.6" cy="216.0" r="1.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="738.4" cy="216.0" r="1.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="730.4" y="223.2" width="11.2" height="8.8" rx="2.0" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="342.0" cy="234.0" r="11.0" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="342.0" y="238.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#fbfaf8" font-weight="700" text-anchor="middle">4</text>
+<path d="M 96 128 L 96 470" fill="none" stroke="#6d8299" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="6 6"/>
+<path d="M 90 136 l 6 -10 l 6 10" fill="none" stroke="#6d8299" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="82" y="300" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" transform="rotate(-90 82 300)" text-anchor="middle">oversight you must keep</text>
+<path d="M 948 470 L 948 128" fill="none" stroke="#8c3b2e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="6 6"/>
+<path d="M 942 136 l 6 10 l 6 -10" fill="none" stroke="#8c3b2e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="964" y="300" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#8c3b2e" transform="rotate(90 964 300)" text-anchor="middle">blast radius</text>
+<text x="130.0" y="536.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">the further down you delegate, the more the control has to move from review to constraint</text>
+<line x1="56.0" y1="558.0" x2="944.0" y2="558.0" stroke="#e9eef4" stroke-width="1.3" stroke-linecap="round"/>
+<text x="56.0" y="580.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">Schematic. The rungs describe what the system is permitted to do, not how capable the model is.</text>
+<text x="944.0" y="580.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="600" text-anchor="end" letter-spacing="1.3">Transformation Tycoon</text>
 </svg>
