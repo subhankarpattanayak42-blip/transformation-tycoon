@@ -42,6 +42,15 @@
   .comp tfoot td{border-top:1.5px solid var(--ink);border-bottom:none;font-weight:700;padding-top:14px}
   .comp a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--line)}
   .comp a:hover{border-bottom-color:var(--accent)}
+  .comp .path{font-family:var(--mono);font-size:10.5px;color:var(--muted);opacity:.8}
+  .comp .small{font-size:12.5px;border-bottom:1px solid var(--line-soft)}
+  .muted-cell{color:var(--muted);font-style:italic;font-size:13px}
+  .links-box{background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:20px 24px;margin:24px 0 8px}
+  .links-box h3{margin:0 0 4px;font-family:var(--serif);font-size:16px;color:var(--ink)}
+  .links-note{margin:0 0 10px;font-size:12.5px;color:var(--muted)}
+  .links-box ol{margin:10px 0 14px 20px;padding:0;font-size:13px;line-height:1.9;color:var(--ink)}
+  .links-box code{font-family:var(--mono);font-size:11.5px;background:var(--surface);border:1px solid var(--line-soft);
+    border-radius:4px;padding:2px 6px;color:var(--accent);word-break:break-all}
   @media (max-width:820px){.note-grid{grid-template-columns:1fr}.comp .bar{display:none}}
 </style>
 </head>
@@ -78,67 +87,101 @@
 
   <section class="wrap" id="components">
     <h2><span class="num">01</span> The components</h2>
-    <p>Eight components, weighted to a total of 100. Each row says what the artefact is here and where to find it, so the pack can be marked against the sheet directly rather than on trust.</p>
+    <p>Eight components, weighted to a total of 100. Every delivered row links straight to the artefact itself, so the pack can be marked from this page without hunting through the site.</p>
 
     <table class="comp">
       <thead>
-        <tr><th>#</th><th>Component</th><th>Weight</th><th>What it is in this pack</th><th>Status</th></tr>
+        <tr><th>#</th><th>Component</th><th>Weight</th><th>Where to find it</th><th>Status</th></tr>
       </thead>
       <tbody>
         <tr>
           <td class="no">1</td>
           <td class="nm">Images</td>
           <td class="wt"><span class="bar" style="width:35px"></span><b>10%</b></td>
-          <td>Six teaching diagrams — the round, the four pedagogies, the ₹60 crore decision, the five seats, the session arc, and sequencing versus debt. <a href="course-outline.html#images">View</a></td>
+          <td>
+            <a href="course-outline.html#images">Gallery — six teaching diagrams</a><br>
+            <span class="path">course-outline.html#images</span><br>
+            <a class="small" href="assets/pedagogy/fig1-round-loop.svg">Fig 1</a> ·
+            <a class="small" href="assets/pedagogy/fig2-four-pedagogies.svg">Fig 2</a> ·
+            <a class="small" href="assets/pedagogy/fig3-northline-decision.svg">Fig 3</a> ·
+            <a class="small" href="assets/pedagogy/fig4-five-roles.svg">Fig 4</a> ·
+            <a class="small" href="assets/pedagogy/fig5-ten-sessions.svg">Fig 5</a> ·
+            <a class="small" href="assets/pedagogy/fig6-debt-sequencing.svg">Fig 6</a>
+          </td>
           <td><span class="pill done">Delivered</span></td>
         </tr>
         <tr>
           <td class="no">2</td>
           <td class="nm">Videos</td>
           <td class="wt"><span class="bar" style="width:35px"></span><b>10%</b></td>
-          <td>The Coburg case, narrated twice — English 1:32 and Bengali 1:41, identical visuals. <a href="index.html#videos">Watch</a></td>
+          <td>
+            <a href="index.html#videos">Video section — both narrations</a><br>
+            <span class="path">index.html#videos</span><br>
+            <a class="small" href="assets/baron-coburg-en.mp4">English, 1:32</a> ·
+            <a class="small" href="assets/baron-coburg-bn.mp4">Bengali, 1:41</a>
+          </td>
           <td><span class="pill done">Delivered</span></td>
         </tr>
         <tr>
           <td class="no">3</td>
           <td class="nm">Case with teaching note</td>
           <td class="wt"><span class="bar" style="width:70px"></span><b>20%</b></td>
-          <td>Northline Retail — the ₹60 crore question — with a separate instructor note covering analysis, board plan and discussion flow. <a href="case.html">Case</a> · <a href="teaching-note.html">Note</a></td>
+          <td>
+            <a href="case.html">Northline case — the ₹60 crore question</a><br>
+            <span class="path">case.html</span><br>
+            <a href="teaching-note.html">Teaching note — analysis, board plan, discussion flow</a><br>
+            <span class="path">teaching-note.html</span><br>
+            <a class="small" href="assets/northline-case-student.pdf">Case PDF (9 pp)</a> ·
+            <a class="small" href="assets/northline-teaching-note.pdf">Note PDF (8 pp)</a>
+          </td>
           <td><span class="pill done">Delivered</span></td>
         </tr>
         <tr>
           <td class="no">4</td>
           <td class="nm">Games</td>
           <td class="wt"><span class="bar" style="width:53px"></span><b>15%</b></td>
-          <td>Transformation Tycoon — a digital board game for eight teams of five, five rounds, roles rotated. <a href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">Play</a></td>
+          <td>
+            <a href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">Play Transformation Tycoon</a><br>
+            <span class="path">subu-prog.github.io/transformation-tycoon</span><br>
+            <a class="small" href="index.html#mechanics">How the game works</a> ·
+            <a class="small" href="index.html#run">Run sheet</a>
+          </td>
           <td><span class="pill done">Delivered</span></td>
         </tr>
         <tr>
           <td class="no">5</td>
           <td class="nm">Course outline (10 sessions)</td>
           <td class="wt"><span class="bar" style="width:35px"></span><b>10%</b></td>
-          <td>Ten sessions in four movements, each with its material and the artefact it produces. <a href="course-outline.html">Outline</a></td>
+          <td>
+            <a href="course-outline.html">Ten-session outline</a><br>
+            <span class="path">course-outline.html</span><br>
+            <a class="small" href="assets/transformation-tycoon-deck.pdf">The deck (PDF)</a>
+          </td>
           <td><span class="pill done">Delivered</span></td>
         </tr>
         <tr>
           <td class="no">6</td>
           <td class="nm">Class note on types of pedagogy</td>
           <td class="wt"><span class="bar" style="width:18px"></span><b>5%</b></td>
-          <td>This page — the handwritten note on four tools, Bloom's taxonomy, building an outline and the assessment types, transcribed and applied. <a href="#note">Read</a></td>
+          <td>
+            <a href="#note">This page — scans, transcript, application</a><br>
+            <span class="path">pedagogy-tools.html#note</span><br>
+            <a class="small" href="assets/pedagogy/notes/pedagogy-tools-note.pdf">Handwritten note (PDF, 2 pp)</a>
+          </td>
           <td><span class="pill done">Delivered</span></td>
         </tr>
         <tr>
           <td class="no">7</td>
           <td class="nm">WAC report</td>
           <td class="wt"><span class="bar" style="width:35px;opacity:.25"></span><b>10%</b></td>
-          <td>Not built yet — to follow separately.</td>
+          <td><span class="muted-cell">Nothing to link yet — to be built and added here.</span></td>
           <td><span class="pill pend">Pending</span></td>
         </tr>
         <tr>
           <td class="no">8</td>
           <td class="nm">Class delivery</td>
           <td class="wt"><span class="bar" style="width:70px;opacity:.25"></span><b>20%</b></td>
-          <td>Not built yet — to follow separately.</td>
+          <td><span class="muted-cell">Nothing to link yet — to be built and added here.</span></td>
           <td><span class="pill pend">Pending</span></td>
         </tr>
       </tbody>
@@ -151,6 +194,23 @@
         </tr>
       </tfoot>
     </table>
+
+    <div class="links-box">
+      <h3>Links to send, in order</h3>
+      <p class="links-note">Plain addresses, one per component, for pasting into a mail or a submission form.</p>
+      <ol>
+        <li><b>Images</b> — <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/course-outline.html#images</code></li>
+        <li><b>Videos</b> — <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/index.html#videos</code></li>
+        <li><b>Case</b> — <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/case.html</code> · <b>Note</b> — <code>…/teaching-note.html</code></li>
+        <li><b>Game</b> — <code>https://subu-prog.github.io/transformation-tycoon/</code></li>
+        <li><b>Course outline</b> — <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/course-outline.html</code></li>
+        <li><b>Pedagogy note</b> — <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/pedagogy-tools.html</code></li>
+        <li><b>WAC report</b> — pending</li>
+        <li><b>Class delivery</b> — pending</li>
+      </ol>
+      <p class="links-note">One link for the whole pack: <code>https://subhankarpattanayak42-blip.github.io/transformation-tycoon/</code></p>
+    </div>
+
     <p style="font-size:12.5px;color:var(--muted);margin-top:10px">Weights are as given in the assessment sheet. Status reflects what exists as an artefact on this site, not what has been marked.</p>
   </section>
 
