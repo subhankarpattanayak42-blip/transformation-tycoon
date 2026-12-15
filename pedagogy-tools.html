@@ -24,7 +24,25 @@
   .bloom span:nth-child(5){background:var(--tint-warm);color:var(--accent-2);border-color:var(--line)}
   .apply td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
   .apply td{font-size:13.5px;line-height:1.55}
-  @media (max-width:820px){.note-grid{grid-template-columns:1fr}}
+  .comp{width:100%;border-collapse:collapse;margin:22px 0 10px;font-size:14px}
+  .comp th{text-align:left;font-family:var(--sans);font-size:11px;letter-spacing:.09em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;padding:10px 12px;border-bottom:1.5px solid var(--ink)}
+  .comp td{padding:13px 12px;border-bottom:1px solid var(--line-soft);vertical-align:middle;line-height:1.5}
+  .comp tr:hover td{background:var(--tint)}
+  .comp .no{font-family:var(--serif);color:var(--accent-2);font-weight:700;width:34px}
+  .comp .nm{font-weight:600;color:var(--ink)}
+  .comp .wt{width:130px;white-space:nowrap}
+  .bar{display:inline-block;height:7px;border-radius:4px;background:var(--accent);vertical-align:middle;
+    margin-right:9px;opacity:.85}
+  .wt b{font-family:var(--serif);font-size:15px;color:var(--ink)}
+  .pill{display:inline-block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;font-weight:700;
+    padding:4px 9px;border-radius:999px;white-space:nowrap}
+  .pill.done{background:#e7efe7;color:#2f5d3a;border:1px solid #c9ddcd}
+  .pill.pend{background:var(--tint-warm);color:var(--accent-2);border:1px solid #e8d9c4}
+  .comp tfoot td{border-top:1.5px solid var(--ink);border-bottom:none;font-weight:700;padding-top:14px}
+  .comp a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--line)}
+  .comp a:hover{border-bottom-color:var(--accent)}
+  @media (max-width:820px){.note-grid{grid-template-columns:1fr}.comp .bar{display:none}}
 </style>
 </head>
 <body>
@@ -57,8 +75,87 @@
     </dl>
   </section>
 
+
+  <section class="wrap" id="components">
+    <h2><span class="num">01</span> The components</h2>
+    <p>Eight components, weighted to a total of 100. Each row says what the artefact is here and where to find it, so the pack can be marked against the sheet directly rather than on trust.</p>
+
+    <table class="comp">
+      <thead>
+        <tr><th>#</th><th>Component</th><th>Weight</th><th>What it is in this pack</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="no">1</td>
+          <td class="nm">Images</td>
+          <td class="wt"><span class="bar" style="width:12px"></span><b>10%</b></td>
+          <td>Six teaching diagrams — the round, the four pedagogies, the ₹60 crore decision, the five seats, the session arc, and sequencing versus debt. <a href="course-outline.html#images">View</a></td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">2</td>
+          <td class="nm">Videos</td>
+          <td class="wt"><span class="bar" style="width:12px"></span><b>10%</b></td>
+          <td>The Coburg case, narrated twice — English 1:32 and Bengali 1:41, identical visuals. <a href="index.html#videos">Watch</a></td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">3</td>
+          <td class="nm">Case with teaching note</td>
+          <td class="wt"><span class="bar" style="width:24px"></span><b>20%</b></td>
+          <td>Northline Retail — the ₹60 crore question — with a separate instructor note covering analysis, board plan and discussion flow. <a href="case.html">Case</a> · <a href="teaching-note.html">Note</a></td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">4</td>
+          <td class="nm">Games</td>
+          <td class="wt"><span class="bar" style="width:18px"></span><b>15%</b></td>
+          <td>Transformation Tycoon — a digital board game for eight teams of five, five rounds, roles rotated. <a href="https://subu-prog.github.io/transformation-tycoon/" target="_blank" rel="noopener">Play</a></td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">5</td>
+          <td class="nm">Course outline (10 sessions)</td>
+          <td class="wt"><span class="bar" style="width:12px"></span><b>10%</b></td>
+          <td>Ten sessions in four movements, each with its material and the artefact it produces. <a href="course-outline.html">Outline</a></td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">6</td>
+          <td class="nm">Class note on types of pedagogy</td>
+          <td class="wt"><span class="bar" style="width:6px"></span><b>5%</b></td>
+          <td>This page — the handwritten note on four tools, Bloom's taxonomy, building an outline and the assessment types, transcribed and applied. <a href="#note">Read</a></td>
+          <td><span class="pill done">Delivered</span></td>
+        </tr>
+        <tr>
+          <td class="no">7</td>
+          <td class="nm">WAC report</td>
+          <td class="wt"><span class="bar" style="width:12px;opacity:.25"></span><b>10%</b></td>
+          <td>Not built yet — to follow separately.</td>
+          <td><span class="pill pend">Pending</span></td>
+        </tr>
+        <tr>
+          <td class="no">8</td>
+          <td class="nm">Class delivery</td>
+          <td class="wt"><span class="bar" style="width:24px;opacity:.25"></span><b>20%</b></td>
+          <td>Not built yet — to follow separately.</td>
+          <td><span class="pill pend">Pending</span></td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td></td><td>Total</td>
+          <td class="wt"><b>100%</b></td>
+          <td>Six of eight delivered — 70% of the weighting; 30% outstanding.</td>
+          <td></td>
+        </tr>
+      </tfoot>
+    </table>
+    <p style="font-size:12.5px;color:var(--muted);margin-top:10px">Weights are as given in the assessment sheet. Status reflects what exists as an artefact on this site, not what has been marked.</p>
+  </section>
+
   <section class="wrap" id="note">
-    <h2><span class="num">01</span> The note itself</h2>
+    <h2><span class="num">02</span> The note itself</h2>
     <div class="note-grid">
       <figure>
         <img src="assets/pedagogy/notes/page-1.png" alt="Handwritten page 1: pedagogy tools and Bloom's taxonomy">
@@ -72,7 +169,7 @@
   </section>
 
   <section class="wrap" id="transcript">
-    <h2><span class="num">02</span> Transcript</h2>
+    <h2><span class="num">03</span> Transcript</h2>
 
     <div class="step">
       <div class="n">1</div>
@@ -159,7 +256,7 @@
   </section>
 
   <section class="wrap" id="apply">
-    <h2><span class="num">03</span> How this pack uses each tool</h2>
+    <h2><span class="num">04</span> How this pack uses each tool</h2>
     <p>The note is not decoration. Every session in the <a href="course-outline.html">ten-session outline</a> draws on these tools deliberately, and the mapping is explicit so a reviewer can check it.</p>
 
     <table class="outline-table apply">
