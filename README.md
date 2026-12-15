@@ -14,7 +14,7 @@ connects them.
 | `index.html` | The showcase site (single page, no build step) |
 | `assets/style.css` | All styling; light and dark themes, print styles |
 | `assets/baron-coburg-en.mp4` | Case video, English narration (1:32) |
-| `assets/baron-coburg-bn.mp4` | Case video, Bengali narration (1:41), same visuals |
+| `assets/baron-coburg-or.mp4` | Case video, Odia narration (1:41), same visuals |
 | `assets/poster-*.jpg` | Video poster frames |
 | `assets/deck/` | The 15 slides, rendered as images for the in-page viewer |
 | `assets/transformation-tycoon-deck.pdf` | The deck as PDF (510 KB), for presenting or printing |
@@ -61,7 +61,7 @@ become tokens and compute, the ox becomes shared platform infrastructure, the
 plough becomes scaffolding and tech debt, and the ploughmaker's bill becomes
 unpaid vendor liabilities.
 
-The English and Bengali versions carry the same visuals.
+The English and Odia versions carry the same visuals.
 
 ## Local preview
 

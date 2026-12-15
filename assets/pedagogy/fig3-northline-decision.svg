@@ -1,4 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 495" width="1000" height="495" role="img" aria-label="Three transformation paths">
-<rect width="1000" height="495" fill="#fbfaf8"/>
-<text x="500" y="56" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="26" fill="#16181d" font-weight="700" text-anchor="middle">The ₹60 crore question</text><text x="500" y="84" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#5f6368" font-weight="400" text-anchor="middle">three paths out of the legacy estate — the trade-off is horizon against debt</text><rect x="60" y="130" width="200" height="96" rx="10" fill="#f1f4f8" stroke="#e3e0d9" stroke-width="1.4"/><text x="160" y="168" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="22" fill="#1f3a5f" font-weight="700" text-anchor="middle">₹60 crore</text><text x="160" y="194" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5f6368" font-weight="400" text-anchor="middle">one budget, one window</text><path d="M 265 178 C 320 178, 320 175, 375 175" fill="none" stroke="#1f3a5f" stroke-width="2.2"/><rect x="380" y="130" width="560" height="88" rx="10" fill="#ffffff" stroke="#e3e0d9" stroke-width="1.4"/><text x="404" y="164" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1f3a5f" font-weight="700" text-anchor="start">Path A</text><text x="404" y="188" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#16181d" font-weight="400" text-anchor="start">Modernise the core first</text><text x="404" y="206" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5f6368" font-weight="400" text-anchor="start">Slow first half,  ·  lower late debt</text><path d="M 265 178 C 320 178, 320 280, 375 280" fill="none" stroke="#a15c1f" stroke-width="2.2"/><rect x="380" y="235" width="560" height="88" rx="10" fill="#ffffff" stroke="#e3e0d9" stroke-width="1.4"/><text x="404" y="269" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#a15c1f" font-weight="700" text-anchor="start">Path B</text><text x="404" y="293" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#16181d" font-weight="400" text-anchor="start">Bolt AI onto the front end</text><text x="404" y="311" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5f6368" font-weight="400" text-anchor="start">Visible early,  ·  compounding debt</text><path d="M 265 178 C 320 178, 320 385, 375 385" fill="none" stroke="#5f6368" stroke-width="2.2"/><rect x="380" y="340" width="560" height="88" rx="10" fill="#ffffff" stroke="#e3e0d9" stroke-width="1.4"/><text x="404" y="374" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#5f6368" font-weight="700" text-anchor="start">Path C</text><text x="404" y="398" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#16181d" font-weight="400" text-anchor="start">Split: core plus one use case</text><text x="404" y="416" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5f6368" font-weight="400" text-anchor="start">Middle both ways,  ·  needs governance</text><text x="500" y="470" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5f6368" font-weight="400" text-anchor="middle" font-style="italic">Schematic of the case's three options. No outcome is predicted — students must defend a choice with a board position.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-label="One road splitting three ways: modernise the core, bolt AI on, or split the investment">
+<rect width="1000" height="600" fill="#fbfaf8"/>
+<text x="60.0" y="54.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="27" fill="#16181d" font-weight="700" text-anchor="start">The ₹60 crore question</text>
+<text x="60.0" y="82.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#6d8299" font-weight="400" text-anchor="start">one budget, three roads out of the legacy estate</text>
+<path d="M 150 520 L 150 430 Q 150 400 200 400 L 300 400" fill="none" stroke="#e9eef4" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 150 520 L 150 430 Q 150 400 200 400 L 300 400" fill="none" stroke="#6d8299" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" stroke-dasharray="7 7"/>
+<circle cx="112.0" cy="500.0" r="12.0" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="112.0" cy="500.0" r="8.6" fill="none" stroke="#fbfaf8" stroke-width="1.4" opacity="1"/>
+<text x="112.0" y="504.2" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.399999999999999" fill="#fbfaf8" font-weight="700" text-anchor="middle">₹</text>
+<circle cx="112.0" cy="462.0" r="12.0" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="112.0" cy="462.0" r="8.6" fill="none" stroke="#fbfaf8" stroke-width="1.4" opacity="1"/>
+<text x="112.0" y="466.2" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.399999999999999" fill="#fbfaf8" font-weight="700" text-anchor="middle">₹</text>
+<circle cx="112.0" cy="424.0" r="12.0" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="112.0" cy="424.0" r="8.6" fill="none" stroke="#fbfaf8" stroke-width="1.4" opacity="1"/>
+<text x="112.0" y="428.2" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.399999999999999" fill="#fbfaf8" font-weight="700" text-anchor="middle">₹</text>
+<text x="150.0" y="552.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#a15c1f" font-weight="700" text-anchor="middle">₹60 crore</text>
+<path d="M 300 400 C 360 400, 360 150 430 150" fill="none" stroke="#1f3a5f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" stroke-dasharray="10 7"/>
+<rect x="430.0" y="104.0" width="500.0" height="96.0" rx="12" fill="#fbfaf8" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
+<circle cx="476.0" cy="152.0" r="30.0" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="0.1"/>
+<rect x="460.0" y="134.0" width="32.0" height="40.0" rx="2" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="467.2" y="144.0" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<rect x="467.2" y="154.0" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<rect x="477.8" y="144.0" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<rect x="477.8" y="154.0" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<rect x="467.2" y="122.0" width="17.6" height="12.0" rx="2" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="522.0" y="140.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="17" fill="#16181d" font-weight="700" text-anchor="start">Core first</text>
+<text x="522.0" y="164.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#6d8299" font-weight="400" text-anchor="start">slow, then cheap</text>
+<text x="522.0" y="184.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">students must defend the order, not the outcome</text>
+<path d="M 300 400 C 360 400, 360 300 430 300" fill="none" stroke="#a15c1f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" stroke-dasharray="10 7"/>
+<rect x="430.0" y="254.0" width="500.0" height="96.0" rx="12" fill="#fbfaf8" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
+<circle cx="476.0" cy="302.0" r="30.0" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="0.1"/>
+<rect x="456.0" y="290.0" width="26.0" height="34.0" rx="2" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="461.2" y="298.5" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<rect x="461.2" y="307.0" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<rect x="469.8" y="298.5" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<rect x="469.8" y="307.0" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<line x1="502.0" y1="294.8" x2="502.0" y2="300.4" stroke="#a15c1f" stroke-width="0.92" stroke-linecap="round"/>
+<circle cx="502.0" cy="293.9" r="1.6" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="494.2" y="300.4" width="15.6" height="12.9" rx="2.7600000000000002" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="499.2" cy="306.8" r="1.5" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="504.8" cy="306.8" r="1.5" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="495.6" y="315.1" width="12.9" height="10.1" rx="2.3000000000000003" fill="#a15c1f" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="522.0" y="290.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="17" fill="#16181d" font-weight="700" text-anchor="start">AI bolted on</text>
+<text x="522.0" y="314.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#6d8299" font-weight="400" text-anchor="start">visible now, dear later</text>
+<text x="522.0" y="334.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">students must defend the order, not the outcome</text>
+<path d="M 300 400 C 360 400, 360 450 430 450" fill="none" stroke="#2f5d3a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" stroke-dasharray="10 7"/>
+<rect x="430.0" y="404.0" width="500.0" height="96.0" rx="12" fill="#fbfaf8" stroke="#e9eef4" stroke-width="1.5" opacity="1"/>
+<circle cx="476.0" cy="452.0" r="30.0" fill="#2f5d3a" stroke="none" stroke-width="1.5" opacity="0.1"/>
+<rect x="456.0" y="442.0" width="24.0" height="32.0" rx="2" fill="#1f3a5f" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="460.5" y="450.0" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<rect x="460.5" y="458.0" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<rect x="468.5" y="450.0" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<rect x="468.5" y="458.0" width="7.0" height="9.0" rx="3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="0.75"/>
+<line x1="500.0" y1="446.7" x2="500.0" y2="451.7" stroke="#2f5d3a" stroke-width="0.84" stroke-linecap="round"/>
+<circle cx="500.0" cy="445.8" r="1.4" fill="#2f5d3a" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="492.9" y="451.7" width="14.3" height="11.8" rx="2.52" fill="#2f5d3a" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="497.5" cy="457.6" r="1.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<circle cx="502.5" cy="457.6" r="1.3" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
+<rect x="494.1" y="465.2" width="11.8" height="9.2" rx="2.1" fill="#2f5d3a" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="522.0" y="440.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="17" fill="#16181d" font-weight="700" text-anchor="start">Split the bet</text>
+<text x="522.0" y="464.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#6d8299" font-weight="400" text-anchor="start">middle, needs rules</text>
+<text x="522.0" y="484.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">students must defend the order, not the outcome</text>
+<line x1="60.0" y1="556.0" x2="940.0" y2="556.0" stroke="#e9eef4" stroke-width="1.4" stroke-linecap="round"/>
+<text x="60.0" y="578.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="start" font-style="italic">Schematic of the case's three paths. No outcome is predicted by the figure.</text>
+<text x="940.0" y="578.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="600" text-anchor="end" letter-spacing="1.4">Transformation Tycoon</text>
 </svg>
