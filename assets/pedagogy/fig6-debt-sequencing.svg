@@ -1,41 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-label="A snowball growing as it rolls down a slope, past markers for each round">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f4ee"/><stop offset="1" stop-color="#eef2f7"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd3e6"/><stop offset="1" stop-color="#7ea3c4"/></linearGradient><linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7dae8"/></linearGradient><linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ea3c4"/><stop offset="1" stop-color="#4a6f94"/></linearGradient></defs>
-<rect width="1000" height="620" fill="url(#sky)"/>
-<text x="56.0" y="54.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="25" fill="#16181d" font-weight="700" text-anchor="start" opacity="1">Debt is a rate, not a fee</text>
-<text x="56.0" y="79.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1">a shortcut you take once is paid for every round after</text>
-<path d="M 90 186 L 600 486 L 600 620 L 90 620 Z" fill="#eef3f8" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
-<path d="M 90 186 L 600 486" fill="none" stroke="#cfd8e0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-<line x1="150.0" y1="234.0" x2="150.0" y2="258.0" stroke="#b7c4cf" stroke-width="1.2" stroke-linecap="round" opacity="1" stroke-dasharray="4 4"/>
-<text x="150.0" y="274.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">R1</text>
-<line x1="250.0" y1="294.0" x2="250.0" y2="318.0" stroke="#b7c4cf" stroke-width="1.2" stroke-linecap="round" opacity="1" stroke-dasharray="4 4"/>
-<text x="250.0" y="334.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">R2</text>
-<line x1="350.0" y1="354.0" x2="350.0" y2="378.0" stroke="#b7c4cf" stroke-width="1.2" stroke-linecap="round" opacity="1" stroke-dasharray="4 4"/>
-<text x="350.0" y="394.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">R3</text>
-<line x1="450.0" y1="414.0" x2="450.0" y2="438.0" stroke="#b7c4cf" stroke-width="1.2" stroke-linecap="round" opacity="1" stroke-dasharray="4 4"/>
-<text x="450.0" y="454.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">R4</text>
-<circle cx="150.0" cy="224.0" r="13.0" fill="#ffffff" stroke="#a9bccd" stroke-width="1.6" opacity="1"/>
-<circle cx="146.1" cy="220.1" r="4.4" fill="#ffffff" stroke="none" stroke-width="1.5" opacity="0.9"/>
-<circle cx="154.4" cy="226.6" r="3.1" fill="#e6eef5" stroke="none" stroke-width="1.5" opacity="1"/>
-<circle cx="250.0" cy="284.0" r="22.0" fill="#ffffff" stroke="#a9bccd" stroke-width="1.6" opacity="1"/>
-<circle cx="243.4" cy="277.4" r="7.5" fill="#ffffff" stroke="none" stroke-width="1.5" opacity="0.9"/>
-<circle cx="257.5" cy="288.4" r="5.3" fill="#e6eef5" stroke="none" stroke-width="1.5" opacity="1"/>
-<circle cx="350.0" cy="344.0" r="34.0" fill="#ffffff" stroke="#a9bccd" stroke-width="1.6" opacity="1"/>
-<circle cx="339.8" cy="333.8" r="11.6" fill="#ffffff" stroke="none" stroke-width="1.5" opacity="0.9"/>
-<circle cx="361.6" cy="350.8" r="8.2" fill="#e6eef5" stroke="none" stroke-width="1.5" opacity="1"/>
-<circle cx="462.0" cy="410.0" r="52.0" fill="#ffffff" stroke="#a9bccd" stroke-width="1.6" opacity="1"/>
-<circle cx="446.4" cy="394.4" r="17.7" fill="#ffffff" stroke="none" stroke-width="1.5" opacity="0.9"/>
-<circle cx="479.7" cy="420.4" r="12.5" fill="#e6eef5" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="700.0" y="250.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1">the same decision,</text>
-<text x="700.0" y="270.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1">re-priced every round</text>
-<path d="M 690 282 q -40 60 -160 108" fill="none" stroke="#8c3b2e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" stroke-dasharray="6 6"/>
-<circle cx="516.0" cy="396.0" r="4.0" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
-<line x1="600.0" y1="518.2" x2="600.0" y2="527.7" stroke="#8c3b2e" stroke-width="1.9" stroke-linecap="round" opacity="1"/>
-<circle cx="600.0" cy="516.3" r="2.8" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
-<rect x="585.8" y="527.7" width="28.5" height="23.8" rx="5.699999999999999" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
-<circle cx="594.8" cy="538.1" r="2.7" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
-<circle cx="605.2" cy="538.1" r="2.7" fill="#fbfaf8" stroke="none" stroke-width="1.5" opacity="1"/>
-<rect x="588.6" y="557.1" width="22.8" height="17.1" rx="4.75" fill="#8c3b2e" stroke="none" stroke-width="1.5" opacity="1"/>
-<text x="600.0" y="604.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">whoever has to change it later</text>
-<text x="56.0" y="600.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1" font-style="italic">Conceptual. The ball is the cost of change, and it never gets cheaper by waiting.</text>
-<text x="944.0" y="600.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="600" text-anchor="end" opacity="1" letter-spacing="1.3">Transformation Tycoon</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-label="A snowball growing as it rolls down a slope towards a figure who has stopped running">
+<rect width="1000" height="620" fill="#fbfaf8"/>
+<text x="56.0" y="52.0" font-family="Iowan Old Style, Palatino Linotype, Palatino, Georgia, serif" font-size="24" fill="#16181d" font-weight="700" text-anchor="start" opacity="1">It started as a shortcut</text>
+<text x="56.0" y="76.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1" font-style="italic">The decision took an afternoon. Meera has now spent three quarters paying for it.</text>
+<path d="M 90 200 L 620 500 L 620 620 L 90 620 Z" fill="#eef3f8" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 90 200 L 620 500" fill="none" stroke="#cfd8e0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<circle cx="150.0" cy="232.0" r="13.0" fill="#ffffff" stroke="#a9bccd" stroke-width="1.6" opacity="1"/>
+<circle cx="146.1" cy="228.1" r="4.4" fill="#ffffff" stroke="none" stroke-width="1.5" opacity="0.95"/>
+<circle cx="154.4" cy="234.3" r="2.9" fill="#e6eef5" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="150.0" y="209.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">Q1</text>
+<circle cx="250.0" cy="290.0" r="22.0" fill="#ffffff" stroke="#a9bccd" stroke-width="1.6" opacity="1"/>
+<circle cx="243.4" cy="283.4" r="7.5" fill="#ffffff" stroke="none" stroke-width="1.5" opacity="0.95"/>
+<circle cx="257.5" cy="294.0" r="4.8" fill="#e6eef5" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="250.0" y="258.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">Q2</text>
+<circle cx="350.0" cy="348.0" r="33.0" fill="#ffffff" stroke="#a9bccd" stroke-width="1.6" opacity="1"/>
+<circle cx="340.1" cy="338.1" r="11.2" fill="#ffffff" stroke="none" stroke-width="1.5" opacity="0.95"/>
+<circle cx="361.2" cy="353.9" r="7.3" fill="#e6eef5" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="350.0" y="305.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">Q3</text>
+<circle cx="462.0" cy="412.0" r="50.0" fill="#ffffff" stroke="#a9bccd" stroke-width="1.6" opacity="1"/>
+<circle cx="447.0" cy="397.0" r="17.0" fill="#ffffff" stroke="none" stroke-width="1.5" opacity="0.95"/>
+<circle cx="479.0" cy="421.0" r="11.0" fill="#e6eef5" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="462.0" y="352.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="400" text-anchor="middle" opacity="1">Q4</text>
+<circle cx="716.0" cy="385.2" r="11.6" fill="#e3b18c" stroke="none" stroke-width="1.5" opacity="1"/>
+<path d="M 704.5 381.0 q 11.6 -14.7 23.1 0 q -4.2 -6.3 -23.1 0 Z" fill="#2b2f36" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 704.5 385.2 q -6.3 8.4 -2.1 18.9" fill="none" stroke="#2b2f36" stroke-width="5.25" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 702.4 404.1 q 13.7 -6.3 27.3 0 l 0 35.7 q -13.7 4.2 -27.3 0 Z" fill="#1f3a5f" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 706.5 439.8 l 8.4 0 l 1.1 37.8 l -7.4 0 Z" fill="#2c3a49" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 717.0 439.8 l 8.4 0 l 1.1 37.8 l -7.4 0 Z" fill="#2c3a49" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<ellipse cx="707.6" cy="482.9" rx="7.4" ry="3.6" fill="#1c2530"/>
+<ellipse cx="722.3" cy="482.9" rx="7.4" ry="3.6" fill="#1c2530"/>
+<line x1="702.4" y1="410.4" x2="684.5" y2="431.4" stroke="#1f3a5f" stroke-width="4.7250000000000005" stroke-linecap="round" opacity="1"/>
+<rect x="674.8" y="425.1" width="18.9" height="25.2" rx="2" fill="#dfe7f0" stroke="#6d8299" stroke-width="1.2" opacity="1"/>
+<circle cx="590.0" cy="356.0" r="11.0" fill="#c98f6a" stroke="none" stroke-width="1.5" opacity="1"/>
+<path d="M 579.0 353.0 q 11.0 -12.0 22.0 0 Z" fill="#9aa3ad" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<line x1="582.0" y1="356.0" x2="587.0" y2="356.0" stroke="#16181d" stroke-width="1.6" stroke-linecap="round" opacity="1"/>
+<line x1="593.0" y1="356.0" x2="598.0" y2="356.0" stroke="#16181d" stroke-width="1.6" stroke-linecap="round" opacity="1"/>
+<path d="M 576.0 374.0 q 14.0 -6.0 28.0 0 l 0 34.0 q -14.0 4.0 -28.0 0 Z" fill="#6d8299" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 581.0 408.0 l 8.0 0 l 1.0 36.0 l -7.0 0 Z" fill="#39424e" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 591.0 408.0 l 8.0 0 l 1.0 36.0 l -7.0 0 Z" fill="#39424e" stroke="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<ellipse cx="582.0" cy="449.0" rx="7.0" ry="3.4" fill="#232b34"/>
+<ellipse cx="596.0" cy="449.0" rx="7.0" ry="3.4" fill="#232b34"/>
+<line x1="576.0" y1="378.0" x2="556.0" y2="378.0" stroke="#6d8299" stroke-width="4.5" stroke-linecap="round" opacity="1"/>
+<line x1="604.0" y1="378.0" x2="608.0" y2="402.0" stroke="#6d8299" stroke-width="4.5" stroke-linecap="round" opacity="1"/>
+<rect x="560.0" y="190.0" width="240.0" height="64.0" rx="10" fill="#ffffff" stroke="#d9d4c8" stroke-width="1.4" opacity="1"/>
+<path d="M 770 254 l 0 14 l -16 -14 Z" fill="#ffffff" stroke="#d9d4c8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="574.0" y="214.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#16181d" font-weight="400" text-anchor="start" opacity="1" font-style="italic">We said we would fix it next quarter.</text>
+<text x="56.0" y="602.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#6d8299" font-weight="400" text-anchor="start" opacity="1" font-style="italic">Conceptual. The ball is the cost of change, and waiting has never made it cheaper.</text>
+<text x="944.0" y="602.0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6d8299" font-weight="600" text-anchor="end" opacity="1" letter-spacing="1.2">Transformation Tycoon</text>
 </svg>
